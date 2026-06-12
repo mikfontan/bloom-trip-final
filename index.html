@@ -1,0 +1,1794 @@
+<!DOCTYPE html>
+<!-- Bloom Trip PRO FINAL: limpio, separado por secciones y listo para GitHub Pages. PIN por defecto: BLOOM2026. -->
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0a0a0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="🌸 Bloom">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='120' fill='%230a0a0f'/%3E%3Ctext x='256' y='340' font-size='300' text-anchor='middle' fill='%23c8f064'%3E🌸%3C/text%3E%3Ctext x='256' y='460' font-size='68' font-family='Arial Black' font-weight='900' text-anchor='middle' fill='%23c8f064'%3EBLOOM%3C/text%3E%3C/svg%3E">
+<meta name="application-name" content="Bloom Trip">
+<meta name="description" content="Guía de viaje Bloom Festival Porto 2026">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<link rel="manifest" href="manifest.json" id="pwaManifest">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%230a0a0f'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(0 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(45 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(90 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(135 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(180 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(225 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(270 256 256)'/%3E%3Cellipse cx='256' cy='180' rx='55' ry='90' fill='%23c8f064' transform='rotate(315 256 256)'/%3E%3Ccircle cx='256' cy='256' r='55' fill='%230a0a0f'/%3E%3Ccircle cx='256' cy='256' r='38' fill='%23f0c864'/%3E%3Ctext x='256' y='430' font-size='72' font-family='Arial Black' font-weight='900' text-anchor='middle' fill='%23c8f064'%3EBLOOM%3C/text%3E%3C/svg%3E">
+<title>🌸 Bloom Trip PRO FINAL — Miguel & Javi</title>
+<style>
+:root{--bg:#0a0a0f;--sur:#111118;--sur2:#191923;--sur3:#1e1e2e;--bd:rgba(255,255,255,0.07);--bd2:rgba(255,255,255,0.12);--ac:#c8f064;--ac2:#f06496;--ac3:#64c8f0;--ac4:#f0c864;--tx:#f0ede8;--txm:#8888aa;--txd:#555566;--r:14px;--rl:20px;--s1:var(--sur);--s2:var(--sur2);--s3:var(--sur3);--fh:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--fb:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--tx);font-family:var(--fb);font-size:15px;line-height:1.65;min-height:100vh;overflow-x:hidden;}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");background-size:200px;pointer-events:none;z-index:9999;}
+
+/* SIDEBAR */
+.sb{width:240px;background:var(--sur);border-right:1px solid var(--bd);position:fixed;top:0;left:0;height:100vh;display:flex;flex-direction:column;z-index:200;transition:transform .3s ease;}
+.sb-logo{padding:22px 18px 14px;border-bottom:1px solid var(--bd);}
+.sb-logo h2{font-family:var(--fh);font-size:17px;font-weight:800;color:var(--ac);letter-spacing:-.02em;}
+.sb-logo small{font-size:11px;color:var(--txm);}
+.sb-nav{flex:1;overflow-y:auto;padding:10px 0;}
+.ni{display:flex;align-items:center;gap:11px;padding:9px 18px;cursor:pointer;transition:all .2s;border:none;background:none;width:100%;text-align:left;color:var(--txm);font-family:var(--fb);font-size:13px;border-left:2px solid transparent;}
+.ni:hover{background:var(--sur2);color:var(--tx);}
+.ni.active{background:rgba(200,240,100,.08);color:var(--ac);border-left-color:var(--ac);}
+.ni .ic{font-size:15px;width:20px;text-align:center;flex-shrink:0;}
+.ni .lb{font-weight:500;}
+.ni .bk{margin-left:auto;background:var(--ac2);color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:999px;}
+.sb-travelers{padding:14px 18px;border-top:1px solid var(--bd);}
+.sb-travelers h4{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--txm);margin-bottom:8px;}
+.tv-chip{display:flex;align-items:center;gap:8px;margin-bottom:6px;}
+.tv-av{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0;}
+.tv-name{font-size:12px;color:var(--tx);}
+.tv-add{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--txd);cursor:pointer;padding:3px 0;background:none;border:none;width:100%;}
+.tv-add:hover{color:var(--txm);}
+
+/* ADMIN BTN */
+.admin-btn-wrap{padding:10px 18px;border-top:1px solid var(--bd);}
+.admin-install-btn{width:100%;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:10px;border:1px solid rgba(200,240,100,.3);background:rgba(200,240,100,.07);color:var(--ac);font-family:var(--fh);font-size:11px;font-weight:700;letter-spacing:.05em;cursor:pointer;transition:all .2s;justify-content:center;}
+.admin-install-btn:hover{background:rgba(200,240,100,.15);transform:translateY(-1px);}
+.admin-install-btn:disabled{opacity:.4;cursor:not-allowed;transform:none;}
+
+/* MAIN */
+.main{margin-left:240px;flex:1;min-height:100vh;}
+.page{display:none;animation:fadeIn .3s ease;}
+.page.active{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+#page-chat{display:none;}
+#page-chat.active{display:flex;flex-direction:column;height:100vh;}
+
+/* HAMBURGER */
+.hbg{display:none;position:fixed;top:10px;left:10px;z-index:300;background:var(--sur);border:1px solid var(--bd);border-radius:10px;padding:8px;cursor:pointer;}
+.hbg span{display:block;width:18px;height:2px;background:var(--tx);margin:3px 0;transition:all .2s;}
+.sb-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:199;}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,rgba(200,240,100,.08) 0%,rgba(240,100,150,.05) 50%,rgba(100,200,240,.04) 100%);border-bottom:1px solid var(--bd);padding:44px 28px 32px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-60px;right:-60px;width:280px;height:280px;background:radial-gradient(circle,rgba(200,240,100,.06),transparent 70%);border-radius:50%;}
+.htag{display:inline-flex;align-items:center;gap:6px;font-size:10px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--ac);background:rgba(200,240,100,.1);border:1px solid rgba(200,240,100,.25);padding:4px 12px;border-radius:999px;margin-bottom:14px;}
+.hero h1{font-family:var(--fh);font-size:clamp(26px,5vw,48px);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-bottom:9px;}
+.hero h1 .g{color:var(--ac);}
+.hero p{font-size:13px;color:var(--txm);max-width:460px;margin-bottom:20px;}
+.hchips{display:flex;flex-wrap:wrap;gap:7px;}
+.hchip{font-size:11px;padding:4px 11px;border-radius:999px;background:var(--sur2);border:1px solid var(--bd2);color:var(--txm);white-space:nowrap;}
+.hchip.g{border-color:rgba(200,240,100,.3);color:var(--ac);background:rgba(200,240,100,.08);}
+
+/* CONTENT */
+.ct{padding:24px 28px;}
+.sl{font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--ac);margin-bottom:5px;}
+.st{font-family:var(--fh);font-size:clamp(20px,3vw,30px);font-weight:800;letter-spacing:-.02em;margin-bottom:20px;}
+
+/* CARDS */
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px;margin-bottom:20px;}
+.card{background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:16px;transition:all .25s;position:relative;overflow:hidden;}
+.card:hover{border-color:rgba(200,240,100,.3);transform:translateY(-2px);box-shadow:0 8px 28px rgba(0,0,0,.3);}
+.cta{position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--ac),transparent);opacity:0;transition:opacity .25s;}
+.card:hover .cta{opacity:1;}
+.ci{font-size:24px;margin-bottom:9px;display:block;}
+.cn{font-family:var(--fh);font-size:13px;font-weight:700;margin-bottom:4px;}
+.cd{font-size:12px;color:var(--txm);line-height:1.5;margin-bottom:10px;}
+.cm{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;}
+.tag{font-size:10px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--sur2);color:var(--txm);border:1px solid var(--bd);}
+.tag.g{background:rgba(200,240,100,.1);color:var(--ac);border-color:rgba(200,240,100,.25);}
+.tag.p{background:rgba(240,100,150,.1);color:var(--ac2);border-color:rgba(240,100,150,.25);}
+.tag.b{background:rgba(100,200,240,.1);color:var(--ac3);border-color:rgba(100,200,240,.25);}
+.tag.go{background:rgba(240,200,100,.1);color:var(--ac4);border-color:rgba(240,200,100,.25);}
+.cl{display:flex;gap:6px;flex-wrap:wrap;}
+.cl a{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;color:var(--ac);text-decoration:none;border:1px solid rgba(200,240,100,.3);padding:3px 9px;border-radius:999px;transition:all .2s;}
+.cl a:hover{background:rgba(200,240,100,.1);}
+.cl a.m{color:var(--ac3);border-color:rgba(100,200,240,.3);}
+.cl a.m:hover{background:rgba(100,200,240,.08);}
+
+/* ACTIONS */
+.ab{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:999px;font-family:var(--fh);font-weight:700;font-size:11px;letter-spacing:.05em;text-decoration:none;border:none;cursor:pointer;transition:all .2s;}
+.ab.pr{background:var(--ac);color:#0a0a0f;}
+.ab.pr:hover{transform:translateY(-1px);box-shadow:0 5px 18px rgba(200,240,100,.25);}
+.ab.se{background:transparent;border:1px solid var(--bd2);color:var(--txm);}
+.ab.se:hover{border-color:var(--ac);color:var(--ac);}
+.ab.ma{background:rgba(100,200,240,.1);border:1px solid rgba(100,200,240,.3);color:var(--ac3);}
+.ab.ma:hover{background:rgba(100,200,240,.18);}
+.ab.bt{background:rgba(240,200,100,.1);border:1px solid rgba(240,200,100,.3);color:var(--ac4);}
+.ab.bt:hover{background:rgba(240,200,100,.18);}
+.ab.ub{background:rgba(240,240,240,.05);border:1px solid rgba(240,240,240,.15);color:var(--tx);}
+.ab.ub:hover{background:rgba(240,240,240,.12);}
+.br{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px;}
+
+/* NOTES */
+.in{background:rgba(100,200,240,.06);border:1px solid rgba(100,200,240,.2);border-radius:10px;padding:11px 15px;font-size:12px;color:var(--ac3);margin-bottom:18px;}
+.in strong{color:#a0ddf0;}
+.wn{background:rgba(240,200,100,.06);border:1px solid rgba(240,200,100,.2);border-radius:10px;padding:11px 15px;font-size:12px;color:var(--ac4);margin-bottom:18px;}
+.wn strong{color:#f0d878;}
+
+/* TIPS */
+.tl{display:flex;flex-direction:column;gap:9px;}
+.tp{display:flex;gap:11px;align-items:flex-start;background:var(--sur);border:1px solid var(--bd);border-radius:10px;padding:11px 13px;}
+.tp-ic{font-size:16px;flex-shrink:0;}
+.tp-tx{font-size:12px;color:var(--txm);}
+.tp-tx strong{color:var(--tx);}
+.tp-tx a{color:var(--ac3);}
+
+/* HIGHLIGHT */
+.hr{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px;}
+.hb{flex:1;min-width:110px;background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:12px;text-align:center;}
+.hbv{font-family:var(--fh);font-size:20px;font-weight:800;color:var(--ac);}
+.hbl{font-size:10px;color:var(--txm);margin-top:2px;text-transform:uppercase;letter-spacing:.07em;}
+
+/* FESTIVAL */
+.fb{background:linear-gradient(135deg,rgba(200,240,100,.06),rgba(240,100,150,.04));border:1px solid rgba(200,240,100,.2);border-radius:var(--rl);padding:22px;margin-bottom:20px;}
+.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:14px;}
+.ac-chip{background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;font-size:12px;font-weight:500;text-align:center;transition:all .2s;text-decoration:none;color:var(--tx);display:block;}
+.ac-chip:hover{transform:scale(1.03);border-color:rgba(200,240,100,.3);}
+.ac-chip.hl{border-color:rgba(200,240,100,.4);background:rgba(200,240,100,.07);font-family:var(--fh);font-weight:700;color:var(--ac);}
+.ac-chip span{display:block;font-size:10px;color:var(--txd);margin-top:3px;}
+.ac-chip:hover span{color:var(--ac);}
+
+/* HOTEL */
+.hoh{background:linear-gradient(135deg,rgba(200,240,100,.07),rgba(100,200,240,.04));border:1px solid rgba(200,240,100,.25);border-radius:var(--rl);padding:22px;margin-bottom:20px;}
+.hoht{font-family:var(--fh);font-size:18px;font-weight:800;color:var(--ac);margin-bottom:3px;}
+.hoha{font-size:12px;color:var(--txm);margin-bottom:14px;}
+.hst{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px;margin-bottom:14px;}
+.hstb{background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:10px;text-align:center;}
+.hstv{font-family:var(--fh);font-size:18px;font-weight:800;color:var(--ac);}
+.hstl{font-size:10px;color:var(--txm);margin-top:2px;text-transform:uppercase;letter-spacing:.07em;}
+
+/* COSTS */
+.ctb{background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;margin-bottom:18px;}
+.crow{display:flex;align-items:center;padding:12px 16px;border-bottom:1px solid var(--bd);gap:9px;}
+.crow:last-child{border-bottom:none;}
+.crow.tot{background:rgba(200,240,100,.06);border-top:1px solid rgba(200,240,100,.2);}
+.crow .ci2{font-size:17px;flex-shrink:0;width:26px;text-align:center;}
+.crow .cl2{flex:1;font-size:12px;color:var(--txm);}
+.crow .cv{font-family:var(--fh);font-weight:700;font-size:13px;color:var(--tx);text-align:right;white-space:nowrap;}
+.crow.tot .cl2{color:var(--tx);font-weight:600;}
+.crow.tot .cv{color:var(--ac);font-size:16px;}
+
+/* ROUTE */
+.rc{background:var(--sur);border:1px solid var(--bd);border-radius:var(--rl);padding:22px;margin-bottom:18px;}
+.rpts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:18px;}
+.rpt{background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:9px 12px;flex:1;min-width:90px;text-align:center;}
+.rpt.dst{border-color:rgba(200,240,100,.3);background:rgba(200,240,100,.06);}
+.rptl{font-size:10px;color:var(--txm);text-transform:uppercase;letter-spacing:.07em;}
+.rptn{font-family:var(--fh);font-size:13px;font-weight:700;margin-top:2px;}
+.rpt.dst .rptn{color:var(--ac);}
+.ra{font-size:16px;color:var(--ac);flex-shrink:0;}
+.rstats{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:9px;}
+.rstat{background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:11px;text-align:center;}
+.rstatv{font-family:var(--fh);font-size:18px;font-weight:800;color:var(--ac);}
+.rstatl{font-size:10px;color:var(--txm);margin-top:2px;}
+
+/* ITINERARY */
+.il{display:flex;flex-direction:column;gap:9px;}
+.ii{display:grid;grid-template-columns:55px 1fr;gap:10px;align-items:start;}
+.it{font-family:var(--fh);font-size:11px;font-weight:700;color:var(--ac);padding-top:9px;text-align:right;}
+.ib{background:var(--sur);border:1px solid var(--bd);border-radius:10px;padding:11px 13px;}
+.ibt{font-weight:600;font-size:13px;margin-bottom:2px;}
+.ibd{font-size:11px;color:var(--txm);}
+.ibd a{color:var(--ac3);}
+
+/* TABS */
+.tabs{display:flex;gap:4px;margin-bottom:18px;background:var(--sur);border:1px solid var(--bd);border-radius:10px;padding:4px;}
+.tb{flex:1;padding:7px 6px;border-radius:7px;border:none;background:transparent;color:var(--txm);font-family:var(--fb);font-size:11px;font-weight:500;cursor:pointer;transition:all .2s;}
+.tb.active{background:var(--sur2);color:var(--tx);border:1px solid var(--bd2);}
+
+/* DIVIDER */
+.sdiv{height:1px;background:var(--bd);margin:24px 0;}
+
+/* ══ WEATHER ══ */
+.wg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-bottom:20px;}
+.wcard{background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:18px;text-align:center;position:relative;}
+.wcard.fest{border-color:rgba(200,240,100,.3);background:rgba(200,240,100,.05);}
+.wcard.rain{border-color:rgba(100,200,240,.3);background:rgba(100,200,240,.04);}
+.wd{font-family:var(--fh);font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--txm);margin-bottom:9px;}
+.wd.f{color:var(--ac);}
+.we{font-size:34px;display:block;margin-bottom:7px;}
+.wt{font-family:var(--fh);font-size:26px;font-weight:800;}
+.wt span{font-size:13px;color:var(--txm);font-weight:400;}
+.wdesc{font-size:11px;color:var(--txm);margin-top:4px;}
+.wbadge{display:inline-block;margin-top:8px;font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:rgba(200,240,100,.15);color:var(--ac);}
+.wbadge.rain{background:rgba(100,200,240,.15);color:var(--ac3);}
+.wload{text-align:center;padding:40px;color:var(--txm);font-size:13px;}
+.wload-spin{display:inline-block;width:24px;height:24px;border:2px solid var(--bd);border-top-color:var(--ac);border-radius:50%;animation:spin .8s linear infinite;margin-bottom:12px;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.precip-bar-wrap{margin-top:8px;}
+.precip-label{font-size:10px;color:var(--txm);margin-bottom:3px;}
+.precip-bar{height:5px;background:var(--sur2);border-radius:999px;overflow:hidden;}
+.precip-fill{height:100%;background:linear-gradient(90deg,var(--ac3),var(--ac));border-radius:999px;transition:width .8s ease;}
+.hourly-rain{margin-top:10px;background:var(--sur2);border-radius:9px;padding:10px;font-size:11px;}
+.hourly-rain-title{color:var(--ac3);font-weight:700;font-size:10px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;}
+.rain-hour-row{display:flex;align-items:center;gap:6px;margin-bottom:4px;}
+.rain-hour-time{color:var(--txm);width:35px;flex-shrink:0;font-size:10px;}
+.rain-hour-bar{flex:1;height:4px;background:var(--sur3);border-radius:999px;overflow:hidden;}
+.rain-hour-fill{height:100%;background:var(--ac3);border-radius:999px;}
+.rain-hour-pct{color:var(--ac3);font-size:10px;width:28px;text-align:right;flex-shrink:0;}
+.wlast{font-size:10px;color:var(--txd);text-align:center;margin-top:8px;}
+.wrefresh{background:none;border:none;color:var(--ac);cursor:pointer;font-size:12px;margin-left:6px;}
+
+/* ══ CHAT ══ */
+.ch-head{padding:14px 18px;background:var(--sur);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:10px;flex-shrink:0;}
+.ch-info h3{font-family:var(--fh);font-size:14px;font-weight:700;}
+.ch-info p{font-size:11px;color:var(--txm);}
+.ch-avs{display:flex;margin-left:auto;}
+.ch-avs .av{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;margin-left:-5px;border:2px solid var(--sur);}
+.ch-msgs{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:12px;}
+.mw{display:flex;gap:9px;align-items:flex-end;}
+.mw.me{flex-direction:row-reverse;}
+.mav{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;}
+.mc{max-width:72%;}
+.ms{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px;padding-left:4px;}
+.mw.me .ms{text-align:right;padding-right:4px;padding-left:0;}
+.mb{padding:9px 13px;border-radius:14px;font-size:13px;line-height:1.5;}
+.mw:not(.me) .mb{background:var(--sur2);border:1px solid var(--bd);border-bottom-left-radius:4px;}
+.mw.me .mb{background:rgba(200,240,100,.12);border:1px solid rgba(200,240,100,.25);border-bottom-right-radius:4px;color:var(--ac);}
+.mt{font-size:10px;color:var(--txd);margin-top:2px;padding:0 4px;}
+.mw.me .mt{text-align:right;}
+.msys{text-align:center;font-size:11px;color:var(--txd);padding:3px 12px;background:var(--sur2);border-radius:999px;margin:0 auto;}
+.ch-in{padding:10px 14px;background:var(--sur);border-top:1px solid var(--bd);display:flex;gap:9px;flex-shrink:0;}
+.ch-inp{flex:1;background:var(--sur2);border:1px solid var(--bd2);border-radius:999px;padding:9px 14px;color:var(--tx);font-family:var(--fb);font-size:13px;outline:none;transition:border-color .2s;}
+.ch-inp:focus{border-color:rgba(200,240,100,.4);}
+.ch-send{width:34px;height:34px;border-radius:50%;background:var(--ac);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s;}
+.ch-send:hover{transform:scale(1.08);}
+
+/* ══ GASTOS ══ */
+.ex-hd{display:flex;align-items:center;gap:10px;margin-bottom:18px;flex-wrap:wrap;}
+.ex-hd h2{font-family:var(--fh);font-size:20px;font-weight:800;flex:1;}
+.add-ex{background:var(--ac);color:#0a0a0f;border:none;border-radius:999px;padding:8px 16px;font-family:var(--fh);font-weight:700;font-size:11px;cursor:pointer;display:flex;align-items:center;gap:5px;transition:all .2s;}
+.add-ex:hover{transform:translateY(-1px);box-shadow:0 5px 18px rgba(200,240,100,.25);}
+.ex-sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:9px;margin-bottom:20px;}
+.esb{background:var(--sur);border:1px solid var(--bd);border-radius:var(--r);padding:12px;text-align:center;}
+.esbv{font-family:var(--fh);font-size:20px;font-weight:800;color:var(--ac);}
+.esbl{font-size:10px;color:var(--txm);text-transform:uppercase;letter-spacing:.07em;margin-top:2px;}
+.ex-list{display:flex;flex-direction:column;gap:7px;}
+.ex-item{background:var(--sur);border:1px solid var(--bd);border-radius:10px;padding:11px 13px;display:flex;align-items:center;gap:10px;}
+.ex-ci{font-size:18px;flex-shrink:0;width:28px;text-align:center;}
+.ex-inf{flex:1;}
+.ex-desc{font-size:13px;font-weight:500;}
+.ex-meta{font-size:11px;color:var(--txm);}
+.ex-amt{font-family:var(--fh);font-size:15px;font-weight:700;color:var(--ac);white-space:nowrap;}
+.ex-del{background:none;border:none;cursor:pointer;color:var(--txd);font-size:15px;padding:4px;transition:color .2s;}
+.ex-del:hover{color:var(--ac2);}
+.ex-pd{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:3px;}
+.ex-sp{font-size:10px;padding:2px 7px;border-radius:999px;border:1px solid var(--bd);color:var(--txd);}
+
+/* ══ TRANSPORT ══ */
+.trcg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin-bottom:20px;}
+.trc{background:var(--sur);border:1px solid var(--bd);border-radius:var(--rl);padding:22px;transition:all .25s;}
+.trc:hover{border-color:rgba(200,240,100,.3);transform:translateY(-2px);}
+.trb{font-family:var(--fh);font-size:20px;font-weight:800;margin-bottom:3px;}
+.trd{font-size:12px;color:var(--txm);margin-bottom:14px;}
+.pbox{background:rgba(200,240,100,.07);border:1px solid rgba(200,240,100,.2);border-radius:10px;padding:11px;margin-bottom:12px;}
+.pbox-l{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--ac);margin-bottom:5px;}
+.pbox-c{font-family:var(--fh);font-size:17px;font-weight:800;color:var(--ac);letter-spacing:.08em;}
+.pbox-d{font-size:11px;color:var(--txm);margin-top:3px;}
+.cpybtn{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:rgba(200,240,100,.1);color:var(--ac);cursor:pointer;border:none;transition:all .2s;margin-top:5px;}
+.cpybtn:hover{background:rgba(200,240,100,.2);}
+
+/* ══ MODALS ══ */
+.mo{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:500;display:none;align-items:flex-end;justify-content:center;}
+.mo.open{display:flex;}
+@media(min-width:600px){.mo.open{align-items:center;}}
+.md{background:var(--sur);border:1px solid var(--bd2);border-radius:20px 20px 0 0;width:100%;max-width:420px;padding:22px;animation:slideUp .3s ease;}
+@media(min-width:600px){.md{border-radius:20px;}}
+@keyframes slideUp{from{transform:translateY(28px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+.md h3{font-family:var(--fh);font-size:15px;font-weight:700;margin-bottom:18px;}
+.fg{margin-bottom:12px;}
+.fl{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--txm);margin-bottom:5px;display:block;}
+.fi,.fs{width:100%;background:var(--sur2);border:1px solid var(--bd2);border-radius:8px;padding:9px 11px;color:var(--tx);font-family:var(--fb);font-size:13px;outline:none;transition:border-color .2s;}
+.fi:focus,.fs:focus{border-color:rgba(200,240,100,.4);}
+.fs option{background:var(--sur2);}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.mbtns{display:flex;gap:7px;margin-top:18px;}
+.mbtns .ab{flex:1;justify-content:center;}
+
+/* TRAVELER MODAL */
+.tv-mr{display:flex;align-items:center;gap:9px;background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:9px 11px;margin-bottom:8px;}
+.tv-mr .av{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;}
+.tv-ei{flex:1;background:none;border:none;color:var(--tx);font-family:var(--fb);font-size:13px;font-weight:500;outline:none;}
+.tv-nr{display:flex;align-items:center;gap:9px;background:var(--sur2);border:1px dashed var(--bd2);border-radius:10px;padding:9px 11px;}
+.tv-ni{flex:1;background:none;border:none;color:var(--tx);font-family:var(--fb);font-size:13px;outline:none;}
+.tv-ni::placeholder{color:var(--txd);}
+.rm-btn{background:none;border:none;color:var(--txd);cursor:pointer;font-size:14px;transition:color .2s;}
+.rm-btn:hover{color:var(--ac2);}
+
+/* INSTALL MODAL */
+.install-steps{display:flex;flex-direction:column;gap:10px;margin-bottom:18px;}
+.is{background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;}
+.is-num{font-family:var(--fh);font-size:18px;font-weight:800;color:var(--ac);flex-shrink:0;line-height:1;}
+.is-content{}
+.is-title{font-weight:600;font-size:13px;margin-bottom:2px;}
+.is-desc{font-size:12px;color:var(--txm);}
+.os-tabs{display:flex;gap:4px;margin-bottom:14px;background:var(--sur2);border:1px solid var(--bd);border-radius:10px;padding:4px;}
+.os-btn{flex:1;padding:7px;border-radius:7px;border:none;background:transparent;color:var(--txm);font-family:var(--fb);font-size:12px;font-weight:500;cursor:pointer;transition:all .2s;}
+.os-btn.active{background:var(--sur3);color:var(--tx);border:1px solid var(--bd2);}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:transparent;}
+::-webkit-scrollbar-thumb{background:var(--bd2);border-radius:999px;}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .sb{transform:translateX(-100%);}
+  .sb.open{transform:translateX(0);}
+  .sb-ov.open{display:block;}
+  .main{margin-left:0;}
+  .hbg{display:block;}
+  .hero{padding:52px 16px 26px;}
+  .ct{padding:18px 14px;}
+  .cg{grid-template-columns:1fr;}
+  .wg{grid-template-columns:1fr 1fr;}
+  .trcg{grid-template-columns:1fr;}
+  .hr{flex-direction:row;}
+  .hb{min-width:90px;}
+  .fr{grid-template-columns:1fr;}
+  .ex-sum{grid-template-columns:1fr 1fr;}
+  .rstats{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:400px){
+  .wg{grid-template-columns:1fr;}
+  .tb{font-size:10px;padding:6px 4px;}
+  .hb{min-width:80px;}
+}
+
+/* ── SPOTIFY PLAYER ── */
+.sp-player{position:fixed;bottom:0;left:235px;right:0;background:rgba(10,10,15,.97);border-top:1px solid rgba(200,240,100,.2);backdrop-filter:blur(16px);z-index:190;padding:8px 16px;display:flex;align-items:center;gap:10px;height:56px;}
+.sp-info{flex:1;min-width:0;}
+.sp-title{font-family:var(--fh);font-size:11px;font-weight:700;color:var(--ac);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.sp-sub{font-size:10px;color:var(--txm);}
+.sp-btn{width:34px;height:34px;border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:all .2s;}
+.sp-play{background:var(--ac);color:#0a0a0f;font-size:13px;}
+.sp-play:hover{transform:scale(1.08);}
+.sp-icon-btn{background:none;border:1px solid var(--bd2);color:var(--txm);font-size:13px;}
+.sp-icon-btn:hover{border-color:var(--ac);color:var(--ac);}
+.sp-vol{width:60px;height:3px;background:var(--s2);border-radius:999px;cursor:pointer;position:relative;}
+.sp-vol-fill{height:100%;background:var(--ac);border-radius:999px;width:70%;pointer-events:none;}
+.sp-progress{flex:1;height:3px;background:var(--s2);border-radius:999px;cursor:pointer;position:relative;max-width:200px;}
+.sp-progress-fill{height:100%;background:var(--ac);border-radius:999px;width:0%;pointer-events:none;transition:width 1s linear;}
+.sp-open-btn{font-size:10px;font-weight:700;color:var(--txm);text-decoration:none;border:1px solid var(--bd);padding:3px 8px;border-radius:999px;white-space:nowrap;transition:all .2s;}
+.sp-open-btn:hover{border-color:var(--ac);color:var(--ac);}
+.sp-hidden{display:none!important;}
+@media(max-width:768px){.sp-player{left:0;}}
+/* Adjust main content to not overlap player */
+.main{padding-bottom:60px;}
+
+/* ── INSTAGRAM ── */
+.ig-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid rgba(240,100,150,.3);background:rgba(240,100,150,.08);color:var(--ac2);font-family:var(--fh);font-size:11px;font-weight:700;text-decoration:none;transition:all .2s;}
+.ig-btn:hover{background:rgba(240,100,150,.16);transform:translateY(-1px);}
+
+/* BLOOMER CHATBOT */
+.bloomer-fab{position:fixed;bottom:70px;right:18px;width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#c8f064,#64c8f0);border:none;cursor:pointer;z-index:400;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 20px rgba(200,240,100,.4);transition:all .2s;animation:fabPulse 3s ease-in-out infinite;}
+.bloomer-fab:hover{transform:scale(1.1);}
+@keyframes fabPulse{0%,100%{box-shadow:0 4px 20px rgba(200,240,100,.4);}50%{box-shadow:0 4px 32px rgba(200,240,100,.7);}}
+.bloomer-window{position:fixed;bottom:130px;right:18px;width:320px;max-height:480px;background:var(--s1);border:1px solid rgba(200,240,100,.3);border-radius:18px;box-shadow:0 16px 48px rgba(0,0,0,.5);z-index:401;display:flex;flex-direction:column;overflow:hidden;transition:all .3s;transform-origin:bottom right;}
+.bloomer-window.hidden{transform:scale(0);opacity:0;pointer-events:none;}
+.bloomer-header{background:linear-gradient(135deg,rgba(200,240,100,.15),rgba(100,200,240,.1));padding:12px 14px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--bd);}
+.bloomer-av{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#c8f064,#64c8f0);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.bloomer-title{flex:1;}
+.bloomer-title h4{font-family:var(--fh);font-size:13px;font-weight:800;color:var(--ac);}
+.bloomer-title p{font-size:10px;color:var(--txm);}
+.bloomer-online{width:8px;height:8px;border-radius:50%;background:#4ade80;flex-shrink:0;animation:pulse 2s infinite;}
+.bloomer-close{background:none;border:none;color:var(--txm);cursor:pointer;font-size:16px;padding:4px;transition:color .2s;}
+.bloomer-close:hover{color:var(--ac2);}
+.bloomer-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:200px;}
+.bm-msg{max-width:85%;font-size:12px;line-height:1.5;padding:8px 11px;border-radius:12px;}
+.bm-bot{background:var(--s2);border:1px solid var(--bd);border-bottom-left-radius:3px;color:var(--tx);align-self:flex-start;}
+.bm-user{background:rgba(200,240,100,.12);border:1px solid rgba(200,240,100,.25);border-bottom-right-radius:3px;color:var(--ac);align-self:flex-end;}
+.bm-typing{display:flex;gap:4px;align-items:center;padding:10px 12px;}
+.bm-dot{width:6px;height:6px;border-radius:50%;background:var(--txm);animation:typing .9s infinite;}
+.bm-dot:nth-child(2){animation-delay:.2s;}
+.bm-dot:nth-child(3){animation-delay:.4s;}
+@keyframes typing{0%,60%,100%{transform:translateY(0);}30%{transform:translateY(-5px);}}
+.bloomer-input-bar{padding:9px;border-top:1px solid var(--bd);display:flex;gap:6px;background:var(--s1);}
+.bloomer-inp{flex:1;background:var(--s2);border:1px solid var(--bd2);border-radius:999px;padding:7px 12px;color:var(--tx);font-size:12px;outline:none;}
+.bloomer-inp:focus{border-color:rgba(200,240,100,.4);}
+.bloomer-send{width:30px;height:30px;border-radius:50%;background:var(--ac);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:12px;}
+.bloomer-mic{width:30px;height:30px;border-radius:50%;background:var(--s2);border:1px solid var(--bd2);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:14px;transition:all .2s;}
+.bloomer-mic.listening{background:rgba(240,100,150,.2);border-color:var(--ac2);animation:micPulse 1s infinite;}
+@keyframes micPulse{0%,100%{transform:scale(1);}50%{transform:scale(1.15);}}
+.bm-quick-btns{display:flex;flex-wrap:wrap;gap:4px;padding:0 12px 8px;}
+.bm-quick{font-size:10px;padding:3px 9px;border-radius:999px;background:var(--s2);border:1px solid var(--bd2);color:var(--txm);cursor:pointer;transition:all .2s;}
+.bm-quick:hover{border-color:var(--ac);color:var(--ac);}
+@media(max-width:400px){.bloomer-window{width:calc(100vw - 24px);right:12px;}}
+
+/* SCHEDULE */
+.schedule-day{margin-bottom:20px;}
+.schedule-day-header{background:linear-gradient(135deg,rgba(200,240,100,.1),rgba(100,200,240,.06));border:1px solid rgba(200,240,100,.25);border-radius:12px;padding:12px 16px;margin-bottom:10px;display:flex;align-items:center;gap:10px;}
+.sch-date{font-family:var(--fh);font-size:14px;font-weight:800;color:var(--ac);}
+.sch-info{font-size:11px;color:var(--txm);}
+.sch-row{display:flex;align-items:center;gap:10px;background:var(--s1);border:1px solid var(--bd);border-radius:9px;padding:10px 13px;margin-bottom:6px;transition:all .2s;}
+.sch-row:hover{border-color:rgba(200,240,100,.3);}
+.sch-time{font-family:var(--fh);font-size:12px;font-weight:700;color:var(--ac);width:80px;flex-shrink:0;text-align:right;}
+.sch-bar{width:3px;height:32px;border-radius:999px;background:var(--ac);flex-shrink:0;}
+.sch-bar.hl{background:linear-gradient(180deg,var(--ac),var(--ac3));}
+.sch-artist{flex:1;}
+.sch-name{font-weight:600;font-size:13px;}
+.sch-style{font-size:10px;color:var(--txm);margin-top:1px;}
+.sch-badge{font-size:9px;font-weight:700;padding:2px 7px;border-radius:999px;background:rgba(200,240,100,.12);color:var(--ac);border:1px solid rgba(200,240,100,.25);}
+.sch-sp{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:600;color:var(--ac);text-decoration:none;border:1px solid rgba(200,240,100,.3);padding:2px 8px;border-radius:999px;transition:all .2s;margin-left:auto;}
+.sch-sp:hover{background:rgba(200,240,100,.1);}
+.sch-pending{background:rgba(240,200,100,.06);border:1px solid rgba(240,200,100,.2);border-radius:10px;padding:12px 14px;font-size:12px;color:var(--ac4);margin-bottom:12px;}
+.sch-live{background:rgba(240,100,150,.06);border:1px solid rgba(240,100,150,.2);border-radius:10px;padding:10px 14px;font-size:11px;color:var(--ac2);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.live-dot{width:7px;height:7px;border-radius:50%;background:var(--ac2);animation:pulse 1.5s infinite;flex-shrink:0;}
+</style>
+
+<style id="bloom-pro-final-overrides">
+/* BLOOM PRO FINAL — navegación limpia por secciones */
+main.main > .page{display:none!important;min-height:100vh;}
+main.main > .page.active{display:block!important;}
+main.main > #page-chat.active{display:flex!important;}
+main.main > .page:not(.active) *{pointer-events:none;}
+#spMiniBtn{position:fixed;right:14px;bottom:14px;z-index:191;width:46px;height:46px;border-radius:50%;border:1px solid rgba(200,240,100,.35);background:rgba(17,17,24,.94);color:var(--ac);font-size:21px;box-shadow:0 10px 32px rgba(0,0,0,.38);display:none;align-items:center;justify-content:center;cursor:pointer;backdrop-filter:blur(14px)}
+#spMiniBtn:hover{transform:translateY(-1px);border-color:var(--ac)}
+.sp-note{font-size:9px;color:var(--txd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+@media(max-width:520px){#spPlayer{gap:6px!important;padding:7px 8px!important}.sp-mobile-hide{display:none!important}#spProg{display:none!important}}
+</style>
+
+</head>
+<body>
+<!-- BLOOM PRO: PIN gate -->
+<div id="pinGate" style="position:fixed;inset:0;background:radial-gradient(circle at top,rgba(200,240,100,.13),rgba(10,10,15,.98) 45%,#0a0a0f);z-index:10000;display:none;align-items:center;justify-content:center;padding:22px;">
+  <div style="width:100%;max-width:390px;background:rgba(17,17,24,.96);border:1px solid rgba(200,240,100,.28);border-radius:22px;padding:24px;box-shadow:0 20px 70px rgba(0,0,0,.55);text-align:center;">
+    <div style="font-size:48px;margin-bottom:8px">🌸</div>
+    <h2 style="font-family:var(--fh);font-size:20px;color:var(--ac);margin-bottom:6px">Bloom Trip PRO</h2>
+    <p style="font-size:12px;color:var(--txm);margin-bottom:16px">Acceso privado para el grupo del viaje.</p>
+    <input id="pinInput" type="password" inputmode="text" autocomplete="off" placeholder="PIN de acceso" style="width:100%;background:var(--sur2);border:1px solid var(--bd2);border-radius:12px;padding:12px 14px;color:var(--tx);font-size:15px;text-align:center;letter-spacing:.18em;outline:none;margin-bottom:10px;">
+    <button onclick="unlockApp()" style="width:100%;border:none;border-radius:999px;background:var(--ac);color:#0a0a0f;padding:12px;font-family:var(--fh);font-weight:800;cursor:pointer;">Entrar</button>
+    <div id="pinMsg" style="min-height:18px;font-size:11px;color:var(--ac2);margin-top:10px"></div>
+    <p style="font-size:10px;color:var(--txd);margin-top:12px">Consejo: comparte el PIN solo con tus amigos.</p>
+  </div>
+</div>
+
+
+<!-- ══ MODALS ══════════════════════════════════════ -->
+
+<!-- EXPENSE MODAL -->
+<div class="mo" id="moEx">
+  <div class="md">
+    <h3>➕ Añadir Gasto</h3>
+    <div class="fg"><label class="fl">Descripción</label><input class="fi" id="exD" placeholder="Ej: Cena Taberna Dos Mercadores"></div>
+    <div class="fr">
+      <div class="fg"><label class="fl">Importe (€)</label><input class="fi" id="exA" type="number" placeholder="0.00" step="0.01"></div>
+      <div class="fg"><label class="fl">Categoría</label>
+        <select class="fs" id="exC">
+          <option value="🍽️">🍽️ Comida</option><option value="🚗">🚗 Transporte</option><option value="🏠">🏠 Alojamiento</option><option value="🎟️">🎟️ Festival</option><option value="☕">☕ Cafetería</option><option value="⛽">⛽ Gasoil</option><option value="🛣️">🛣️ Peaje</option><option value="🛒">🛒 Compras</option><option value="🏛️">🏛️ Turismo</option><option value="📦">📦 Otro</option>
+        </select>
+      </div>
+    </div>
+    <div class="fr">
+      <div class="fg"><label class="fl">Pagado por</label><select class="fs" id="exP"></select></div>
+      <div class="fg"><label class="fl">División</label>
+        <select class="fs" id="exS">
+          <option value="50/50">50/50</option><option value="solo">Solo yo</option><option value="todo">Todo el grupo</option>
+        </select>
+      </div>
+    </div>
+    <div class="mbtns">
+      <button class="ab se" onclick="closeModal('moEx')">Cancelar</button>
+      <button class="ab pr" onclick="addExpense()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- TRAVELER MODAL -->
+<div class="mo" id="moTv">
+  <div class="md">
+    <h3>👥 Editar Viajeros</h3>
+    <div id="tvBody"></div>
+    <div class="tv-nr"><div class="av" style="background:var(--sur);border:1px dashed var(--bd2);color:var(--txd);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;">+</div><input class="tv-ni" id="tvNew" placeholder="Añadir nuevo viajero..."></div>
+    <div class="mbtns">
+      <button class="ab se" onclick="closeModal('moTv')">Cancelar</button>
+      <button class="ab pr" onclick="saveTravelers()">Guardar</button>
+    </div>
+  </div>
+</div>
+
+<!-- INSTALL MODAL — Solución real iOS -->
+<div class="mo" id="moInst">
+  <div class="md" style="max-width:490px;max-height:92vh;overflow-y:auto">
+    <div style="text-align:center;padding:8px 0 12px">
+      <span style="font-size:46px;display:block;margin-bottom:6px">🌸</span>
+      <h3 style="font-family:var(--fh);font-size:16px;font-weight:800;margin-bottom:3px">Instalar / Compartir la App</h3>
+      <p style="font-size:11px;color:var(--txm)">Dos formas de usarla — elige la que prefieras</p>
+    </div>
+
+    <!-- OPCIÓN A: USO DIRECTO -->
+    <div style="background:rgba(100,200,240,.06);border:1px solid rgba(100,200,240,.25);border-radius:12px;padding:14px;margin-bottom:12px">
+      <div style="font-family:var(--fh);font-size:12px;font-weight:800;color:var(--ac3);margin-bottom:8px">⚡ OPCIÓN A — Abrir la app YA en Safari (recomendada)</div>
+      <div style="font-size:11px;color:var(--txm);line-height:1.6">
+        <strong style="color:var(--tx)">1.</strong> Pulsa el botón verde de abajo <strong>"⬇️ Descargar / Abrir App"</strong><br>
+        <strong style="color:var(--tx)">2.</strong> Se abrirá <strong style="color:var(--ac3)">una nueva pestaña de Safari</strong> con la app funcionando al completo ✅<br>
+        <strong style="color:var(--tx)">3.</strong> Para tener el icono en tu pantalla: toca <strong>Compartir ⬆</strong> (barra inferior de Safari) → <strong>"Añadir a pantalla de inicio"</strong> → nómbrala <strong>Bloom Trip</strong><br>
+        <span style="color:var(--txd)">¡Listo! 🌸 Si Safari bloquea la ventana, ve a Ajustes → Safari → Bloqueo de ventanas → Desactívalo y vuelve a pulsar.</span>
+      </div>
+    </div>
+
+    <!-- OPCIÓN B: ICONO EN PANTALLA DE INICIO -->
+    <div style="background:rgba(200,240,100,.06);border:1px solid rgba(200,240,100,.25);border-radius:12px;padding:14px;margin-bottom:12px">
+      <div style="font-family:var(--fh);font-size:12px;font-weight:800;color:var(--ac);margin-bottom:8px">🌸 OPCIÓN B — Icono en pantalla de inicio + compartir por link (recomendada)</div>
+      <div style="font-size:11px;color:var(--txm);line-height:1.6;margin-bottom:10px">
+        iOS solo permite "Añadir a pantalla de inicio" desde una página web en Safari. La solución: <strong style="color:var(--tx)">sube el archivo a un hosting gratuito (1 minuto, sin registro)</strong> y obtendrás un enlace web.
+      </div>
+      <div style="font-size:11px;color:var(--txm);line-height:1.7">
+        <strong style="color:var(--tx)">1.</strong> Desde un PC/Mac (o el propio iPhone), descarga el archivo con el botón de abajo<br>
+        <strong style="color:var(--tx)">2.</strong> Entra en <a href="https://tiiny.host" target="_blank" style="color:var(--ac)">tiiny.host</a> (gratis) y <strong>arrastra el archivo</strong> → pulsa "Launch"<br>
+        <strong style="color:var(--tx)">3.</strong> Te da un enlace tipo <em>bloom-trip.tiiny.site</em> — <strong style="color:var(--ac)">ábrelo en Safari en tu iPhone</strong><br>
+        <strong style="color:var(--tx)">4.</strong> En Safari: botón <strong>Compartir ⬆</strong> → <strong>"Añadir a pantalla de inicio"</strong> → aparece el icono 🌸<br>
+        <strong style="color:var(--tx)">5.</strong> <strong style="color:var(--ac)">Para Javi: envíale solo el enlace por WhatsApp</strong> — él hace el paso 4 y listo. ¡Mucho más fácil que enviar archivos!
+      </div>
+      <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap">
+        <a href="https://tiiny.host" target="_blank" class="ab pr" style="font-size:10px;padding:6px 12px">🚀 Abrir tiiny.host</a>
+        <a href="https://app.netlify.com/drop" target="_blank" class="ab se" style="font-size:10px;padding:6px 12px">Alternativa: Netlify Drop</a>
+      </div>
+    </div>
+
+    <!-- DOWNLOAD/OPEN BUTTON -->
+    <button onclick="downloadApp()" style="width:100%;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px;border-radius:11px;border:none;background:var(--ac);color:#0a0a0f;font-family:var(--fh);font-size:13px;font-weight:800;cursor:pointer;margin-bottom:12px">
+      ⬇️ Descargar / Abrir App
+    </button>
+
+    <!-- ENVIAR A JAVI -->
+    <div style="background:var(--s2);border:1px solid var(--bd);border-radius:10px;padding:11px 13px;margin-bottom:10px">
+      <div style="font-family:var(--fh);font-size:11px;font-weight:700;color:var(--tx);margin-bottom:6px">📤 Enviar a Javi — la forma más fácil</div>
+      <div style="font-size:11px;color:var(--txm);line-height:1.7">
+        <strong style="color:var(--ac)">🔗 Comparte este chat:</strong> reenvíale a Javi el enlace de esta conversación — al pulsar "⬇️ Descargar / Abrir App" en su iPhone, se le abrirá igual en Safari<br>
+        <strong>📡 AirDrop (iPhone↔iPhone):</strong> pulsa "Descargar / Abrir App", luego en Safari toca Compartir ⬆ → AirDrop → selecciona a Javi<br>
+        <strong>📎 WhatsApp:</strong> en Safari toca Compartir ⬆ → WhatsApp, y envíale el enlace de la página
+      </div>
+    </div>
+
+    <div style="background:rgba(240,200,100,.06);border:1px solid rgba(240,200,100,.2);border-radius:9px;padding:9px 11px;font-size:10px;color:var(--ac4);margin-bottom:10px">
+      <strong>🤖 Android (para Javi si tiene Android):</strong> descargar archivo → abrir con Chrome → menú ⋮ → "Añadir a pantalla de inicio". Funciona directamente.
+    </div>
+
+    <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap">
+      <button class="ab se" onclick="backupData()" style="font-size:10px;padding:6px 12px">💾 Copia datos</button>
+      <button class="ab se" onclick="lockApp()" style="font-size:10px;padding:6px 12px">🔒 Bloquear</button>
+      <button class="ab se" onclick="resetAppData()" style="font-size:10px;padding:6px 12px;color:var(--ac2);border-color:rgba(240,100,150,.35)">🧹 Reset</button>
+    </div>
+    <div class="mbtns" style="margin-top:4px">
+      <button class="ab se" onclick="closeModal('moInst')" style="width:100%;justify-content:center">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HAMBURGER ══ -->
+<button class="hbg" onclick="toggleSB()" id="hbgBtn"><span></span><span></span><span></span></button>
+<div class="sb-ov" id="sbOv" onclick="toggleSB()"></div>
+
+<!-- ══ SIDEBAR ══ -->
+<aside class="sb" id="sb">
+  <div class="sb-logo">
+    <h2>🌸 Bloom Trip</h2>
+    <small>27–28 Jun 2026 · Braga/Maia</small>
+  </div>
+  <nav class="sb-nav">
+    <button class="ni active" onclick="SP('home')"><span class="ic">🏠</span><span class="lb">Inicio</span></button>
+    <button class="ni" onclick="SP('festival')"><span class="ic">🎵</span><span class="lb">Festival</span></button>
+    <button class="ni" onclick="SP('aloj')"><span class="ic">🏡</span><span class="lb">Alojamiento</span></button>
+    <button class="ni" onclick="SP('comer')"><span class="ic">🍽️</span><span class="lb">Comer & Cafés</span></button>
+    <button class="ni" onclick="SP('visitar')"><span class="ic">🗺️</span><span class="lb">Qué Visitar</span></button>
+    <button class="ni" onclick="SP('ruta')"><span class="ic">🚗</span><span class="lb">Ruta & Peajes</span></button>
+    <button class="ni" onclick="SP('gastos')"><span class="ic">💸</span><span class="lb">Gastos</span></button>
+    <button class="ni" onclick="SP('tiempo')"><span class="ic">🌤️</span><span class="lb">Tiempo en vivo</span></button>
+    <button class="ni" onclick="SP('plan')"><span class="ic">📋</span><span class="lb">Plan Día a Día</span></button>
+    <button class="ni" onclick="SP('trans')"><span class="ic">🚕</span><span class="lb">Transporte Local</span></button>
+    <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" class="ni" style="text-decoration:none"><span class="ic">📸</span><span style="font-weight:500">Instagram Bloom</span></a>
+    <button class="ni" onclick="SP('chat')"><span class="ic">💬</span><span class="lb">Chat del Viaje</span><span class="bk" id="chBadge" style="display:none">!</span></button>
+  </nav>
+  <div class="sb-travelers">
+    <h4>Viajeros</h4>
+    <div id="tvList"></div>
+    <button class="tv-add" onclick="openModal('moTv');renderTvModal()"><div class="tv-av" style="background:var(--sur2);border:1px dashed var(--bd2);color:var(--txd);">✎</div><span>Editar viajeros</span></button>
+  </div>
+  <div class="admin-btn-wrap">
+    <button class="admin-install-btn" id="adminInstBtn" onclick="openModal('moInst')">📲 Instalar App</button>
+  </div>
+</aside>
+
+<!-- ══ MAIN ══ -->
+<main class="main">
+
+<!-- HOME -->
+<div class="page active" id="page-home">
+  <div class="hero">
+    <div class="htag">🌸 Guía de Viaje</div>
+    <h1><span class="g">Bloom</span> Birthday<br>Weekend 2026</h1>
+    <p>Todo lo que necesitáis, <span id="heroNames">Miguel & Javi</span>. Sin papel, sin complicaciones.</p>
+    <div class="hchips">
+      <span class="hchip g">📅 27–28 Junio</span>
+      <span class="hchip">📍 Parque Avioso, Maia</span>
+      <span class="hchip">🚗 ~185 km desde Pontevedra</span>
+      <span class="hchip">🎵 House · Tech House</span>
+    </div>
+  </div>
+  <div class="ct">
+    <div class="cg">
+      <div class="card" onclick="SP('festival')" style="cursor:pointer"><div class="cta"></div><span class="ci">🎵</span><div class="cn">Festival Bloom</div><div class="cd">Line-up completo con Spotify + cómo llegar.</div><div class="br"><span class="ab se" style="font-size:10px;padding:5px 12px">Ver →</span></div></div>
+      <div class="card" onclick="SP('aloj')" style="cursor:pointer"><div class="cta"></div><span class="ci">🏡</span><div class="cn">Alojamiento</div><div class="cd">Retiro en Ribeirão — base cerca de Famalicão.</div><div class="br"><span class="ab se" style="font-size:10px;padding:5px 12px">Ver →</span></div></div>
+      <div class="card" onclick="SP('gastos')" style="cursor:pointer"><div class="cta"></div><span class="ci">💸</span><div class="cn">Control de Gastos</div><div class="cd">Registra todo y divide entre viajeros al instante.</div><div class="br"><span class="ab se" style="font-size:10px;padding:5px 12px">Abrir →</span></div></div>
+      <div class="card" onclick="SP('chat')" style="cursor:pointer"><div class="cta"></div><span class="ci">💬</span><div class="cn">Chat del Grupo</div><div class="cd">Coordínate con Javi en tiempo real.</div><div class="br"><span class="ab se" style="font-size:10px;padding:5px 12px">Abrir →</span></div></div>
+      <div class="card" onclick="SP('trans')" style="cursor:pointer"><div class="cta"></div><span class="ci">🚕</span><div class="cn">Pedir Taxi</div><div class="cd">Bolt y Uber con descuentos activos.</div><div class="br"><span class="ab se" style="font-size:10px;padding:5px 12px">Ver →</span></div></div>
+      <div class="card" onclick="SP('tiempo')" style="cursor:pointer"><div class="cta"></div><span class="ci">🌤️</span><div class="cn">Tiempo en Vivo</div><div class="cd">Previsión horaria actualizada al momento para Maia.</div><div class="br"><span class="ab se" style="font-size:10px;padding:5px 12px">Ver →</span></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FESTIVAL -->
+<div class="page" id="page-festival">
+  <div class="hero"><div class="htag">🎵 El Evento</div><h1>Bloom <span class="g">Birthday</span><br>Weekend</h1><p>Dos días de música open-air en Parque de Avioso, Maia.</p></div>
+  <div class="ct">
+    <div class="fb">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:18px;">
+        <div><div style="font-size:10px;color:var(--txm);text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px;">📅 Fechas</div><div style="font-family:var(--fh);font-weight:700;font-size:13px;">27–28 Junio 2026</div></div>
+        <div><div style="font-size:10px;color:var(--txm);text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px;">🕛 Horario</div><div style="font-family:var(--fh);font-weight:700;font-size:13px;">12:00 → 23:59</div></div>
+        <div><div style="font-size:10px;color:var(--txm);text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px;">📍 Lugar</div><div style="font-family:var(--fh);font-weight:700;font-size:13px;">Parque de Avioso, Maia</div></div>
+        <div><div style="font-size:10px;color:var(--txm);text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px;">🎵 Estilo</div><div style="font-family:var(--fh);font-weight:700;font-size:13px;">House · Tech · Disco</div></div>
+      </div>
+      <div class="br">
+        <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank" class="ab pr">🎟 Entradas — 15€ (2 días)</a>
+        <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" class="ig-btn">📸 Instagram @bloomfest.pt</a>
+        <a href="https://www.google.com/maps/search/Parque+de+Avioso+Maia+Portugal" target="_blank" class="ab ma">📍 Google Maps</a>
+      </div>
+    </div>
+    <div class="sl" style="margin-bottom:10px">🎧 Line-Up — Toca para escuchar en Spotify</div>
+    <div class="lg">
+      <a href="https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8" target="_blank" class="ac-chip hl">🎧 Carlita<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Folamour" target="_blank" class="ac-chip hl">🎧 Folamour<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Gui%20Boratto" target="_blank" class="ac-chip hl">🎧 Gui Boratto<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Dam%20Swindle" target="_blank" class="ac-chip hl">🎧 Dam Swindle<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Beltran%20DJ" target="_blank" class="ac-chip hl">🎧 Beltran<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Tommy%20Soul%20DJ" target="_blank" class="ac-chip">Tommy Soul<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Miguel%20Rendeiro%20DJ" target="_blank" class="ac-chip">Miguel Rendeiro<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Magupi%20DJ" target="_blank" class="ac-chip">Magupi<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Oxal%C3%A1%20DJ%20Portugal" target="_blank" class="ac-chip">Oxalá<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Paulo%20Assis%20DJ" target="_blank" class="ac-chip">Paulo Assis<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Shia%20DJ%20Portugal" target="_blank" class="ac-chip">Shia<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Paulo%20PG%20DJ" target="_blank" class="ac-chip">Paulo PG<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Neffe%20DJ" target="_blank" class="ac-chip">Neffe<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Jay%20Lopez%20DJ" target="_blank" class="ac-chip">Jay Lopez<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Markito%20DJ%20Portugal" target="_blank" class="ac-chip">Markito<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Ohxal%C3%A1%20live" target="_blank" class="ac-chip">Ohxalá <small style="font-size:9px">LIVE</small><span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/La%20Marie%20DJ%20Portugal" target="_blank" class="ac-chip">La Marie<span>▶ Spotify</span></a>
+      <a href="https://open.spotify.com/search/Xinobi" target="_blank" class="ac-chip hl">🎧 Xinobi<span>▶ Spotify</span></a>
+    </div>
+    <div class="sdiv"></div>
+    <div class="sl" style="margin-bottom:9px">🕐 Horarios de Actuaciones</div>
+    <div style="background:var(--s1);border:1px dashed rgba(200,240,100,.35);border-radius:14px;padding:18px;text-align:center;margin-bottom:14px">
+      <div style="font-size:30px;margin-bottom:8px">⏳</div>
+      <div style="font-family:var(--fh);font-size:13px;font-weight:700;color:var(--ac);margin-bottom:5px">Horarios aún no publicados</div>
+      <div style="font-size:11px;color:var(--txm);max-width:380px;margin:0 auto 12px;line-height:1.6">El festival suele publicar los horarios por escenario 1–2 semanas antes del evento. Compruébalo en sus canales oficiales — y pregúntale a <strong style="color:var(--ac)">🌸 Bloomer</strong> en el chat: te dirá dónde mirar las últimas novedades.</div>
+      <div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap">
+        <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" class="ab pr" style="font-size:10px;padding:6px 13px">📸 Ver Instagram oficial</a>
+        <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank" class="ab se" style="font-size:10px;padding:6px 13px">🎟 Ver en Shotgun</a>
+        <button onclick="SP('chat');setTimeout(()=>{if(typeof setMsgMode==='function')setMsgMode('bloomer')},300)" class="ab se" style="font-size:10px;padding:6px 13px">🌸 Preguntar a Bloomer</button>
+      </div>
+      <div style="font-size:10px;color:var(--txd);margin-top:10px">💡 Cuando se publiquen, este es el sitio donde anotarlos: Sáb 12:00–00:00 · Dom 12:00–00:00</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ALOJAMIENTO -->
+<div class="page" id="page-aloj">
+  <div class="hero"><div class="htag">🏡 Base de Operaciones</div><h1>Alojamiento en <span class="g">Ribeirão</span></h1><p>Apartamento Airbnb · Vila Nova de Famalicão, Braga · Portugal</p></div>
+  <div class="ct">
+    <div class="hoh">
+      <div class="hoht">🏡 Encantador retiro en Ribeirão con terraza</div>
+      <div class="hoha">Rua Portas do Minho 8, Ribeirão, 4760-706 Vila Nova de Famalicão, Braga, Portugal</div>
+      <div class="hst">
+        <div class="hstb"><div class="hstv">⭐ 5.0</div><div class="hstl">Valoración</div></div>
+        <div class="hstb"><div class="hstv">~8 km</div><div class="hstl">A Famalicão</div></div>
+        <div class="hstb"><div class="hstv">~38 km</div><div class="hstl">Al festival</div></div>
+        <div class="hstb"><div class="hstv">Parking</div><div class="hstl">Coche recomendado</div></div>
+      </div>
+      <div class="br">
+        <a href="https://www.google.com/maps/place/Rua+Portas+do+Minho+8,+4760-706+Ribeirao,+Vila+Nova+de+Famalicao,+Portugal" target="_blank" class="ab ma">📍 Google Maps</a>
+        <a href="https://ul.waze.com/ul?q=Rua+Portas+do+Minho+8,+Ribeirao,+Vila+Nova+de+Famalicao,+Portugal&navigate=yes" target="_blank" class="ab se">🗺 Waze</a>
+        <a href="tel:+351300600096" class="ab se">📞 Llamar</a>
+      </div>
+    </div>
+    <div class="in"><strong>💡 Estratégico:</strong> Base tranquila en Ribeirão, cerca de Famalicão y con acceso rápido por A7/A3 al Parque de Avioso (~30 min en coche).</div>
+    <div class="sl" style="margin-bottom:10px">🚕 Desde tu hotel al festival</div>
+    <div class="tl">
+      <div class="tp"><div class="tp-ic">🚗</div><div class="tp-tx"><strong>En coche propio:</strong> ~18 km por VCI/A3. ~20 minutos. Parking disponible en el parque.</div></div>
+      <div class="tp"><div class="tp-ic">🚕</div><div class="tp-tx"><strong>Bolt/Uber:</strong> ~10–15€ por trayecto. <a href="#" onclick="SP('trans');return false">Ver descuentos →</a></div></div>
+      <div class="tp"><div class="tp-ic">🚇</div><div class="tp-tx"><strong>Metro:</strong> Línea Amarilla → Maia (~20 min). Luego taxi local al parque.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- COMER -->
+<div class="page" id="page-comer">
+  <div class="hero"><div class="htag">🍽️ Gastronomía Local</div><h1>Comer & <span class="g">Beber</span></h1><p>Ribeirão · Famalicão · Braga · Lo mejor cerca del alojamiento</p></div>
+  <div class="ct">
+    <div class="in"><strong>📍 Desde Ribeirão:</strong> Famalicão centro a 8 km · Braga a 18 km · Guimarães a 25 km · Porto a 45 km. La gastronomía del Minho es una de las mejores de Portugal.</div>
+
+    <div class="sl" style="margin-bottom:9px">☕ Desayuno — Cerca del Alojamiento</div>
+    <div class="cg" style="margin-bottom:20px">
+      <div class="card"><div class="cta"></div><span class="ci">🥐</span><div class="cn">Padaria Ribeirão</div><div class="cd">Panaderías locales en la Av. Portas do Minho / EN-14. Galão + pastel de nata + torrada con manteiga. Desayuno portugués auténtico a 2 min del alojamiento.</div><div class="cm"><span class="tag g">💶 Económico</span><span class="tag g">⏰ Desde 7:30</span></div><div class="cl"><a href="https://www.google.com/maps/search/padaria+pastelaria+Ribeirao+Vila+Nova+Famalicao" target="_blank" class="m">📍 Maps</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">☕</span><div class="cn">Cafés en Famalicão Centro</div><div class="cd">A 8 km del alojamiento. Cafetería portuguesa clásica: bica, galão, meios de leite. El mejor inicio del día antes del festival.</div><div class="cm"><span class="tag g">💶 Económico</span><span class="tag g">⏰ Desde 7:00</span></div><div class="cl"><a href="https://www.google.com/maps/search/caf%C3%A9+desayuno+Vila+Nova+de+Famalicao+centro" target="_blank" class="m">📍 Maps</a><a href="https://www.tripadvisor.es/Restaurants-g676780-c8-Vila_Nova_de_Famalicao_Braga_District_Northern_Portugal.html" target="_blank">⭐ Tripadvisor</a></div></div>
+    </div>
+
+    <div class="sl" style="margin-bottom:9px">🍽️ Almuerzo & Cena — Famalicão (8 km)</div>
+    <div class="cg" style="margin-bottom:20px">
+      <div class="card"><div class="cta"></div><span class="ci">🐟</span><div class="cn">Tasca do Minho</div><div class="cd">Tasca tradicional en Famalicão. Bacalhau à brás, caldo verde, arroz de pato. Cocina casera minhota de primer nivel. Muy económica. 💰 "Prato do dia" desde ~7€.</div><div class="cm"><span class="tag go">⭐ 4.3+</span><span class="tag g">💶 Económico</span></div><div class="cl"><a href="https://www.google.com/maps/search/tasca+restaurante+tradicional+Vila+Nova+Famalicao" target="_blank" class="m">📍 Tascas Famalicão</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🥩</span><div class="cn">Restaurante O Ribeirão</div><div class="cd">Restaurante local en Ribeirão (Av. Portas do Minho / N14). Cocina portuguesa clásica: rojões, carne assada. El sitio más cercano al alojamiento.</div><div class="cm"><span class="tag g">💶 Precio medio</span></div><div class="cl"><a href="https://www.google.com/maps/search/restaurante+Ribeirao+Vila+Nova+Famalicao+N14" target="_blank" class="m">📍 Maps</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🫕</span><div class="cn">Restaurantes Famalicão Centro</div><div class="cd">El centro de Vila Nova de Famalicão tiene excelente oferta: desde marisquerías hasta restaurantes de autor. A 8 km del alojamiento. 💰 Pide el "menú do dia" entre semana: plato + bebida + café por 8–12€.</div><div class="cm"><span class="tag go">⭐ 4.0–4.6</span><span class="tag g">💶 Precio medio</span></div><div class="cl"><a href="https://www.google.com/maps/search/restaurante+almuerzo+cena+Vila+Nova+de+Famalicao" target="_blank" class="m">📍 Maps</a><a href="https://www.tripadvisor.es/Restaurants-g676780-Vila_Nova_de_Famalicao_Braga_District_Northern_Portugal.html" target="_blank">⭐ Tripadvisor</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🦐</span><div class="cn">Marisqueira en Famalicão</div><div class="cd">Marisco fresco del Atlántico. Gambas, percebes, amêijoas à bulhão pato. Una noche de marisco en la zona del Minho es imprescindible.</div><div class="cm"><span class="tag g">💶 Precio medio-alto</span></div><div class="cl"><a href="https://www.google.com/maps/search/marisqueira+Vila+Nova+de+Famalicao" target="_blank" class="m">📍 Marisquerías</a></div></div>
+    </div>
+
+    <div class="sdiv"></div>
+    <div class="sl" style="margin-bottom:9px">🏙️ Braga Ciudad — 18 km del alojamiento</div>
+    <div class="cg" style="margin-bottom:20px">
+      <div class="card"><div class="cta"></div><span class="ci">🍷</span><div class="cn">Gastrotascas Braga Centro</div><div class="cd">Braga tiene una escena gastronómica vibrante. Caldo verde, arroz de sarrabulho, posta mirandesa. Zona histórica llena de bares y restaurantes.</div><div class="cm"><span class="tag go">⭐ 4.4+</span></div><div class="cl"><a href="https://www.google.com/maps/search/restaurante+tradicional+Braga+centro+historico" target="_blank" class="m">📍 Maps Braga</a><a href="https://www.tripadvisor.es/Restaurants-g189154-Braga_Braga_District_Northern_Portugal.html" target="_blank">⭐ Top Braga</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">☕</span><div class="cn">Cafés con Encanto — Braga</div><div class="cd">El Café Vianna (Praça da República, desde 1882) y el Café A Brasileira. Patrimonio histórico en cada taza. 💰 La "bica" (espresso) en barra cuesta menos que en mesa, como en toda Portugal.</div><div class="cm"><span class="tag go">⭐ 4.5+</span><span class="tag g">💶 Económico</span></div><div class="cl"><a href="https://www.google.com/maps/search/Caf%C3%A9+Vianna+Braga+Pra%C3%A7a+Rep%C3%BAblica" target="_blank" class="m">📍 Café Vianna</a></div></div>
+    </div>
+
+    <div class="sl" style="margin-bottom:9px">🏰 Guimarães — 25 km del alojamiento</div>
+    <div class="cg">
+      <div class="card"><div class="cta"></div><span class="ci">🫙</span><div class="cn">Restaurantes Históricos Guimarães</div><div class="cd">El centro medieval de Guimarães está lleno de restaurantes con cocina tradicional. Sarrabulho, bacalhau con broa, papas con sarrabulho. Precio excelente.</div><div class="cm"><span class="tag go">⭐ 4.2–4.7</span><span class="tag g">💶 Económico</span></div><div class="cl"><a href="https://www.google.com/maps/search/restaurante+tradicional+Guimaraes+centro+historico" target="_blank" class="m">📍 Maps Guimarães</a><a href="https://www.tripadvisor.es/Restaurants-g189153-Guimaraes_Braga_District_Northern_Portugal.html" target="_blank">⭐ Top Guimarães</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🥐</span><div class="cn">Pastelerías Guimarães Centro</div><div class="cd">Torta de Guimarães, pudim abade de Priscos, toucinho do céu. Los dulces tradicionales portugueses del norte. Perfectos con un café da manhã.</div><div class="cm"><span class="tag go">⭐ 4.5+</span><span class="tag g">💶 Económico</span></div><div class="cl"><a href="https://www.google.com/maps/search/pastelaria+doceria+Guimaraes" target="_blank" class="m">📍 Dulces locales</a></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="page" id="page-visitar">
+  <div class="hero"><div class="htag">🗺️ Turismo</div><h1>Qué <span class="g">Ver</span><br>en Porto</h1></div>
+  <div class="ct">
+    <div class="gn"><strong>💰 Consejo de ahorro:</strong> Casi todos los monumentos de Porto ofrecen descuento comprando online (y evitas colas). Estudiantes, jóvenes &lt;25 y seniors 65+ tienen tarifa reducida con documento. La <a href="https://www.portocard.city" target="_blank" style="color:var(--ac)">Porto Card</a> incluye transporte + descuentos del 15–50% en monumentos si pasáis un día entero en Porto.</div>
+    <div class="sl" style="margin-bottom:9px">⛪ Cerca del Alojamiento — Braga & Guimarães</div>
+    <div class="cg" style="margin-bottom:18px">
+      <div class="card"><div class="cta"></div><span class="ci">⛪</span><div class="cn">Bom Jesus do Monte — Braga</div><div class="cd">Santuario barroco Patrimonio UNESCO con escalinata monumental de 577 escalones. 💡 Sube a pie (gratis) y baja en el funicular histórico (~€2) — el más antiguo del mundo que funciona con contrapeso de agua. A 20 min del alojamiento.</div><div class="cm"><span class="tag go">⭐ 4.7·23k</span><span class="tag g">Gratis</span><span class="tag b">📍 18 km</span></div><div class="cl"><a href="https://www.google.com/maps/search/Santu%C3%A1rio+Bom+Jesus+do+Monte+Braga" target="_blank" class="m">📍 Maps</a><a href="https://bomjesus.pt" target="_blank">ℹ Web oficial</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🏰</span><div class="cn">Castillo de Guimarães</div><div class="cd">La cuna de Portugal. Castillo medieval del s.X donde nació el primer rey portugués. Centro histórico Patrimonio UNESCO. 💰 Entrada ~€2 · Dto. jóvenes y seniors · Ticket combinado con Paço dos Duques más barato.</div><div class="cm"><span class="tag go">⭐ 4.7·18k</span><span class="tag">~€2</span><span class="tag b">📍 25 km</span></div><div class="cl"><a href="https://www.google.com/maps/search/Castelo+de+Guimar%C3%A3es" target="_blank" class="m">📍 Maps</a><a href="https://pduques.culturanorte.gov.pt" target="_blank">🎟 Entradas</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🏛️</span><div class="cn">Centro Histórico de Guimarães</div><div class="cd">Calles medievales perfectamente conservadas, Praça da Oliveira, Largo do Toural. Pasear es gratis y es de los cascos históricos más bonitos de Portugal. Ideal para la mañana del sábado antes del festival.</div><div class="cm"><span class="tag go">⭐ 4.8</span><span class="tag g">Gratis</span><span class="tag b">📍 25 km</span></div><div class="cl"><a href="https://www.google.com/maps/search/centro+historico+Guimaraes+Pra%C3%A7a+Oliveira" target="_blank" class="m">📍 Maps</a></div></div>
+    </div>
+    <div class="sl" style="margin-bottom:9px">🌊 Porto — 45 km (si os sobra tiempo)</div>
+
+    <div class="cg">
+      <div class="card"><div class="cta"></div><span class="ci">🌊</span><div class="cn">Ribeira do Porto</div><div class="cd">Paseo fluvial histórico UNESCO. Al atardecer es mágico.</div><div class="cm"><span class="tag go">⭐ 4.8·11k</span><span class="tag g">Gratis</span></div><div class="cl"><a href="https://www.google.com/maps/search/Ribeira+Cais+da+Ribeira+Porto" target="_blank" class="m">📍 Maps</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">⛪</span><div class="cn">Catedral de Porto (Sé)</div><div class="cd">Románica del s. XII. Azulejos y claustro gótico increíbles.</div><div class="cm"><span class="tag go">⭐ 4.6·37k</span><span class="tag g">Entrada libre</span></div><div class="cl"><a href="https://www.google.com/maps/search/Catedral+Porto+Terreiro+da+S%C3%A9" target="_blank" class="m">📍 Maps</a><a href="https://www.se-porto.pt" target="_blank">ℹ Web</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🗼</span><div class="cn">Torre dos Clérigos</div><div class="cd">240 escalones. Las mejores vistas de Porto. Compra online.</div><div class="cm"><span class="tag go">⭐ 4.6·21k</span><span class="tag">~€10</span><span class="tag g">💰 Online: más barato y sin cola</span></div><div class="cl"><a href="https://www.google.com/maps/search/Torre+dos+Cl%C3%A9rigos+Porto" target="_blank" class="m">📍 Maps</a><a href="https://www.torredosclerigos.pt" target="_blank">🎟 Entradas</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🏛️</span><div class="cn">Palácio da Bolsa</div><div class="cd">La Sala Árabe inspira la Alhambra de Granada. Tour 30 min.</div><div class="cm"><span class="tag go">⭐ 4.5·13k</span><span class="tag">~€14</span><span class="tag g">💰 Dto. estudiantes/seniors</span></div><div class="cl"><a href="https://www.google.com/maps/search/Pal%C3%A1cio+da+Bolsa+Porto" target="_blank" class="m">📍 Maps</a><a href="https://palaciodabolsa.com" target="_blank">🎟 Entradas</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🦚</span><div class="cn">Jardins do Palácio de Cristal</div><div class="cd">Jardín con pavos reales, vistas al Duero. Perfecto antes del festival.</div><div class="cm"><span class="tag go">⭐ 4.6·47k</span><span class="tag g">Gratis</span></div><div class="cl"><a href="https://www.google.com/maps/search/Jardins+Pal%C3%A1cio+de+Cristal+Porto" target="_blank" class="m">📍 Maps</a></div></div>
+      <div class="card"><div class="cta"></div><span class="ci">🌉</span><div class="cn">Puente Dom Luís I</div><div class="cd">Icónico puente de hierro. Crúzalo a pie. De noche impresionante.</div><div class="cm"><span class="tag go">⭐ 4.8</span><span class="tag g">Gratis</span></div><div class="cl"><a href="https://www.google.com/maps/search/Ponte+Dom+Lu%C3%ADs+I+Porto" target="_blank" class="m">📍 Maps</a></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- RUTA -->
+<div class="page" id="page-ruta">
+  <div class="hero"><div class="htag">🚗 Trayecto</div><h1>Pontevedra <span class="g">⇌</span><br>Parque de Avioso</h1><p>Ida y vuelta · Alfa Romeo 159 SW 1.9 JTDM</p></div>
+  <div class="ct">
+    <!-- IDA -->
+    <div class="sl" style="margin-bottom:8px">🟢 IDA — Viernes 26 Jun · Pontevedra → Ribeirão, Braga</div>
+    <div class="rc">
+      <div class="rpts">
+        <div class="rpt"><div class="rptl">🏁 Salida</div><div class="rptn">Pontevedra</div></div>
+        <div class="ra">→</div>
+        <div class="rpt"><div class="rptl">🇵🇹 Frontera</div><div class="rptn">Tui/Valença</div></div>
+        <div class="ra">→</div>
+        <div class="rpt dst"><div class="rptl">🏡 Destino</div><div class="rptn">Ribeirão, Braga</div></div>
+      </div>
+      <div class="rstats">
+        <div class="rstat"><div class="rstatv">~145 km</div><div class="rstatl">Distancia</div></div>
+        <div class="rstat"><div class="rstatv">~1h 35m</div><div class="rstatl">Duración</div></div>
+        <div class="rstat"><div class="rstatv">A9→A55→A3</div><div class="rstatl">Autopistas</div></div>
+        <div class="rstat"><div class="rstatv">~35–38€</div><div class="rstatl">Peajes totales</div></div>
+      </div>
+    </div>
+    <!-- VUELTA -->
+    <div class="sl" style="margin-bottom:8px">🔴 RUTA VUELTA — Lunes 29 Junio</div>
+    <div class="rc">
+      <div class="rpts">
+        <div class="rpt dst"><div class="rptl">🏁 Salida</div><div class="rptn">Ribeirão, Braga</div></div>
+        <div class="ra">→</div>
+        <div class="rpt"><div class="rptl">🇵🇹 Frontera</div><div class="rptn">Valença/Tui</div></div>
+        <div class="ra">→</div>
+        <div class="rpt"><div class="rptl">🏠 Llegada</div><div class="rptn">Pontevedra</div></div>
+      </div>
+      <div class="rstats">
+        <div class="rstat"><div class="rstatv">~145 km</div><div class="rstatl">Distancia</div></div>
+        <div class="rstat"><div class="rstatv">~1h 35m</div><div class="rstatl">Duración</div></div>
+        <div class="rstat"><div class="rstatv">A7→A3→A55→A9</div><div class="rstatl">Autopistas</div></div>
+        <div class="rstat"><div class="rstatv">~35–38€</div><div class="rstatl">Peajes totales</div></div>
+      </div>
+    </div>
+
+    <div class="br" style="margin-bottom:20px">
+      <a href="https://www.google.com/maps/dir/Pontevedra,+Spain/Rua+Portas+do+Minho+8,+4760-706+Ribeirao,+Vila+Nova+de+Famalicao,+Portugal" target="_blank" class="ab pr">🗺 Ruta IDA en Google Maps</a>
+      <a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8,+4760-706+Ribeirao,+Portugal/Pontevedra,+Spain" target="_blank" class="ab ma">🗺 Ruta VUELTA en Maps</a>
+      <a href="https://ul.waze.com/ul?q=Rua+Portas+do+Minho+8+Ribeirao+Portugal&navigate=yes" target="_blank" class="ab se">📍 Waze</a>
+    </div>
+
+    <div class="wn"><strong>⚠️ Peajes Portugal (A3):</strong> Telepeaje electrónico obligatorio. Regístralo en <a href="https://www.easytoll.pt" target="_blank" style="color:var(--ac4)">easytoll.pt</a> o compra TollCard en CEPSA (A3 km 23). Sin registro → multa.</div>
+
+    <!-- PASOS IDA -->
+    <div class="sl" style="margin-bottom:8px">📋 Paso a paso — IDA</div>
+    <div class="il" style="margin-bottom:20px">
+      <div class="ii"><div class="it">1</div><div class="ib"><div class="ibt">Pontevedra → Vigo (AP-9)</div><div class="ibd">Dirección Sur. ~30 km. Peaje AP-9: ~2.50€.</div></div></div>
+      <div class="ii"><div class="it">2</div><div class="ib"><div class="ibt">Vigo → Tui / Valença (A-55)</div><div class="ibd">Hasta el Puente Internacional. Cruce libre a Portugal.</div></div></div>
+      <div class="ii"><div class="it">3</div><div class="ib"><div class="ibt">Valença → Maia (A3 Portugal)</div><div class="ibd">Peaje <strong style="color:var(--ac)">~10.20€</strong> (electrónico). Salida 4 → Maia / Aeropuerto.</div></div></div>
+      <div class="ii"><div class="it">4</div><div class="ib"><div class="ibt">Famalicão Norte → <a href="https://www.google.com/maps/place/Rua+Portas+do+Minho+8+Ribeirao" target="_blank">Ribeirão (Alojamiento)</a></div><div class="ibd">Rua dos Vanzeleres 285. ~5 km desde salida A3. Check-in y descanso.</div></div></div>
+    </div>
+
+    <!-- PASOS VUELTA -->
+    <div class="sl" style="margin-bottom:8px">📋 Paso a paso — VUELTA</div>
+    <div class="il" style="margin-bottom:20px">
+      <div class="ii"><div class="it">1</div><div class="ib"><div class="ibt">Rua dos Vanzeleres → A3 Norte</div><div class="ibd">Dirección Valença / Vigo. Incorporación a la A3 desde Maia.</div></div></div>
+      <div class="ii"><div class="it">2</div><div class="ib"><div class="ibt">Maia → Valença (A3 Portugal)</div><div class="ibd">Peaje <strong style="color:var(--ac)">~10.20€</strong> (electrónico). Dirección Norte.</div></div></div>
+      <div class="ii"><div class="it">3</div><div class="ib"><div class="ibt">Valença → Vigo (A-55 / A-52)</div><div class="ibd">Cruce a España por el Puente Internacional Tui-Valença.</div></div></div>
+      <div class="ii"><div class="it">4</div><div class="ib"><div class="ibt">Vigo → Pontevedra (AP-9)</div><div class="ibd">Peaje AP-9: ~2.50€. Casa dulce casa. 🏠</div></div></div>
+    </div>
+
+    <!-- COMBUSTIBLE IDA Y VUELTA -->
+    <div class="sl" style="margin-bottom:8px">⛽ Combustible — Total Ida + Vuelta</div>
+    <div class="ctb" style="margin-bottom:20px">
+      <div class="crow"><div class="ci2">🛣️</div><div class="cl2">Distancia total (ida + vuelta)</div><div class="cv">~370 km</div></div>
+      <div class="crow"><div class="ci2">⛽</div><div class="cl2">Consumo Alfa 159 1.9 JTDM (real)</div><div class="cv">~6.5 L/100km</div></div>
+      <div class="crow"><div class="ci2">🪣</div><div class="cl2">Litros consumidos totales</div><div class="cv">~24 L</div></div>
+      <div class="crow"><div class="ci2">💶</div><div class="cl2">Precio gasoil (España, jun 2026)</div><div class="cv">~1.679 €/L</div></div>
+      <div class="crow tot"><div class="ci2">💰</div><div class="cl2">Total combustible (ida + vuelta)</div><div class="cv">~40 €</div></div>
+    </div>
+
+    <div class="sl" style="margin-bottom:8px">💸 Resumen total de peajes — Ida + Vuelta</div>
+    <div class="ctb" style="margin-bottom:20px">
+      <div class="crow"><div class="ci2">🛣️</div><div class="cl2">AP-9 España × 2 viajes</div><div class="cv">~5 €</div></div>
+      <div class="crow"><div class="ci2">🇵🇹</div><div class="cl2">A3 Portugal IDA (Valença→Maia)</div><div class="cv">~10.20 €</div></div>
+      <div class="crow"><div class="ci2">🇵🇹</div><div class="cl2">A3 Portugal VUELTA (Maia→Valença)</div><div class="cv">~10.20 €</div></div>
+      <div class="crow tot"><div class="ci2">💰</div><div class="cl2">Total peajes (ambos viajes)</div><div class="cv">~25 €</div></div>
+    </div>
+
+    <div class="hr">
+      <div class="hb"><div class="hbv">~40 €</div><div class="hbl">Gasoil total</div></div>
+      <div class="hb"><div class="hbv">~25 €</div><div class="hbl">Peajes total</div></div>
+      <div class="hb"><div class="hbv">~65 €</div><div class="hbl">Total transporte</div></div>
+      <div class="hb"><div class="hbv">~32 €</div><div class="hbl">Por persona</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- GASTOS -->
+
+<!-- HORARIOS -->
+<div class="page" id="page-schedule">
+  <div class="hero">
+    <div class="htag">⏱️ Programa</div>
+    <h1>Horarios <span class="g">del Festival</span></h1>
+    <p>Bloom Birthday Weekend · 27 & 28 Junio 2026 · Parque do Avioso, Maia</p>
+  </div>
+  <div class="ct">
+    <div class="sch-live">
+      <div class="live-dot"></div>
+      <div>
+        <strong>Actualización automática</strong> — Bloomer vigila Instagram y web del festival. 
+        <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" style="color:var(--ac2)">@bloomfest.pt</a> publica los horarios cuando están disponibles.
+        <button onclick="checkScheduleUpdate()" style="background:none;border:1px solid rgba(240,100,150,.3);color:var(--ac2);border-radius:999px;padding:2px 8px;font-size:10px;cursor:pointer;margin-left:6px">🔄 Verificar ahora</button>
+      </div>
+    </div>
+    <div class="sch-pending">
+      <strong>⏳ Horarios detallados pendientes de publicación</strong><br>
+      El Bloom aún no ha publicado los horarios exactos por artista. En cuanto estén disponibles en 
+      <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank" style="color:var(--ac4)">Shotgun</a> o 
+      <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" style="color:var(--ac4)">@bloomfest.pt</a>, 
+      Bloomer te avisará. Los horarios estimados abajo son aproximados basados en ediciones anteriores.
+    </div>
+
+    <!-- SÁBADO 27 -->
+    <div class="schedule-day">
+      <div class="schedule-day-header">
+        <span style="font-size:20px">🌸</span>
+        <div>
+          <div class="sch-date">Sábado 27 Junio — DÍA 1</div>
+          <div class="sch-info">Apertura de puertas: 12:00 · Cierre estimado: 00:00–01:00</div>
+        </div>
+      </div>
+      <div class="sch-row"><div class="sch-time">12:00 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Apertura — DJs locales</div><div class="sch-style">Warm-up · House · Tech House</div></div></div>
+      <div class="sch-row"><div class="sch-time">13:00 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Paulo Assis</div><div class="sch-style">House · Tech House</div></div><a href="https://open.spotify.com/search/Paulo%20Assis%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">14:30 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Markito</div><div class="sch-style">House · Disco</div></div><a href="https://open.spotify.com/search/Markito%20DJ%20Portugal" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">16:00 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Jay Lopez</div><div class="sch-style">House · Funk</div></div><a href="https://open.spotify.com/search/Jay%20Lopez%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">17:30 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Ohxalá <span class="sch-badge">LIVE</span></div><div class="sch-style">House · Live Act</div></div><a href="https://open.spotify.com/search/Ohxal%C3%A1" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">19:00 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Tommy Soul</div><div class="sch-style">House · Soul · Disco</div></div><a href="https://open.spotify.com/search/Tommy%20Soul%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">20:30 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Dam Swindle <span class="sch-badge">HEADLINER</span></div><div class="sch-style">House · Funk · Disco</div></div><a href="https://open.spotify.com/search/Dam%20Swindle" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">22:30 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Carlita <span class="sch-badge">HEADLINER</span></div><div class="sch-style">Melodic House · Techno</div></div><a href="https://open.spotify.com/artist/1GVbOnrND8b3eh2JZ4opw8" target="_blank" class="sch-sp">▶ Spotify</a></div>
+    </div>
+
+    <!-- DOMINGO 28 -->
+    <div class="schedule-day">
+      <div class="schedule-day-header">
+        <span style="font-size:20px">🌸</span>
+        <div>
+          <div class="sch-date">Domingo 28 Junio — DÍA 2</div>
+          <div class="sch-info">Apertura de puertas: 12:00 · Cierre estimado: 00:00–01:00</div>
+        </div>
+      </div>
+      <div class="sch-row"><div class="sch-time">12:00 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Apertura — DJs residentes</div><div class="sch-style">Warm-up · Deep House</div></div></div>
+      <div class="sch-row"><div class="sch-time">13:00 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Paulo PG b2b Neffe</div><div class="sch-style">Tech House · House</div></div><a href="https://open.spotify.com/search/Paulo%20PG%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">14:30 →</div><div class="sch-bar"></div><div class="sch-artist"><div class="sch-name">Miguel Rendeiro</div><div class="sch-style">House · Melodic</div></div><a href="https://open.spotify.com/search/Miguel%20Rendeiro%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">16:00 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Shia b2b La Marie</div><div class="sch-style">House · Tech House · B2B</div></div><a href="https://open.spotify.com/search/Shia%20DJ%20Portugal" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">17:30 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Magupi <span class="sch-badge">LIVE</span></div><div class="sch-style">House · Live Act</div></div><a href="https://open.spotify.com/search/Magupi%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">19:00 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Xinobi <span class="sch-badge">HEADLINER</span></div><div class="sch-style">House · Funk · Disco</div></div><a href="https://open.spotify.com/search/Xinobi" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">20:30 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Folamour <span class="sch-badge">HEADLINER</span></div><div class="sch-style">House · Disco · Funk</div></div><a href="https://open.spotify.com/search/Folamour" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">22:30 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Gui Boratto <span class="sch-badge">LIVE · HEADLINER</span></div><div class="sch-style">Electronic · Techno · Live</div></div><a href="https://open.spotify.com/search/Gui%20Boratto" target="_blank" class="sch-sp">▶ Spotify</a></div>
+      <div class="sch-row"><div class="sch-time">00:00 →</div><div class="sch-bar hl"></div><div class="sch-artist"><div class="sch-name">Beltran <span class="sch-badge">CLOSING</span></div><div class="sch-style">Tech House · House</div></div><a href="https://open.spotify.com/search/Beltran%20DJ" target="_blank" class="sch-sp">▶ Spotify</a></div>
+    </div>
+
+    <div style="background:var(--s2);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;font-size:11px;color:var(--txm);margin-top:8px">
+      <strong style="color:var(--tx)">⚠️ Horarios estimados</strong> basados en ediciones anteriores del Bloom. Los horarios oficiales se publicarán en <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" style="color:var(--ac3)">@bloomfest.pt</a> e <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank" style="color:var(--ac3)">shotgun.live</a>. Pregunta a <strong style="color:var(--ac)">Bloomer 🌸</strong> (botón verde) para actualizaciones.
+    </div>
+  </div>
+</div>
+
+<div class="page" id="page-gastos">
+  <div class="ct" style="padding-top:26px">
+    <div class="ex-hd">
+      <div><div class="sl">Control Financiero</div><h2>💸 Gastos del Viaje</h2></div>
+      <button class="add-ex" onclick="openModal('moEx')">➕ Añadir</button>
+      <button class="add-ex" style="background:transparent;border:1px solid var(--bd2);color:var(--txm)" onclick="exportExpensesCSV()">⬇️ CSV</button>
+      <button class="add-ex" style="background:transparent;border:1px solid var(--bd2);color:var(--txm)" onclick="shareExpensesWhatsApp()">📲 Compartir</button>
+    </div>
+    <div class="ex-sum" id="exSum">
+      <div class="esb"><div class="esbv" id="sTotal">0 €</div><div class="esbl">Total</div></div>
+      <div class="esb"><div class="esbv" id="sT0">0 €</div><div class="esbl" id="lT0">Miguel</div></div>
+      <div class="esb"><div class="esbv" id="sT1">0 €</div><div class="esbl" id="lT1">Javi</div></div>
+      <div class="esb"><div class="esbv" id="sBal" style="color:var(--ac3)">—</div><div class="esbl">Balance</div></div>
+    </div>
+    <div class="ex-list" id="exList">
+      <div style="text-align:center;padding:36px;color:var(--txm)"><div style="font-size:36px;margin-bottom:10px">🧾</div><div style="font-size:13px">Sin gastos aún. Pulsa ➕ para añadir.</div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══ TIEMPO ══ -->
+<div class="page" id="page-tiempo">
+  <div class="hero"><div class="htag">🌤️ Tiempo en Directo</div><h1>Ribeirão & <span class="g">Maia</span></h1><p>Actualización automática cada 30 min · Open-Meteo</p></div>
+  <div class="ct">
+    <div class="tabs" style="max-width:320px">
+      <button class="tb active" onclick="switchWxZone('ribeirao',this)">🏡 Ribeirão</button>
+      <button class="tb" onclick="switchWxZone('maia',this)">🎵 Maia (Festival)</button>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;flex-wrap:wrap;gap:6px">
+      <div class="sl" style="margin-bottom:0" id="wxZoneLabel">📍 Ribeirão, Vila Nova de Famalicão</div>
+      <button onclick="wxDone=false;loadWx(true)" class="ab se" style="font-size:10px;padding:4px 9px">🔄 Actualizar</button>
+    </div>
+    <div id="wCont"><div style="text-align:center;padding:32px;color:var(--txm)"><div class="wspin" style="margin:0 auto 10px"></div><div style="font-size:12px">Conectando con Open-Meteo...</div></div></div>
+    <div class="wlast" id="wLast"></div>
+    <div class="sdiv"></div>
+    <div class="sl" style="margin-bottom:8px">🌸 Días del Festival (27–28 Jun · Maia)</div>
+    <div id="wFest"><div style="text-align:center;padding:20px;color:var(--txm)"><div class="wspin" style="margin:0 auto 8px"></div><div style="font-size:11px">Cargando previsión festival...</div></div></div>
+    <div class="sdiv"></div>
+    <div class="tl">
+      <div class="tp"><div class="tp-ic">👕</div><div class="tp-tx"><strong>Ropa:</strong> Ligera de día (22–24°C). Sudadera para las noches del festival.</div></div>
+      <div class="tp"><div class="tp-ic">🌂</div><div class="tp-tx"><strong>Si llueve:</strong> La app muestra nivel y hora estimada de precipitación. Chubasquero ligero recomendado.</div></div>
+      <div class="tp"><div class="tp-ic">📱</div><div class="tp-tx"><a href="https://www.meteoblue.com/es/tiempo/semana/ribeirao_portugal" target="_blank">meteoblue Ribeirão</a> · <a href="https://www.meteo.pt" target="_blank">IPMA/meteo.pt oficial</a></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PLAN -->
+<div class="page" id="page-plan">
+  <div class="hero"><div class="htag">📋 Itinerario</div><h1>Plan <span class="g">Día a Día</span></h1><p>Cada día separado para que no se mezcle la información.</p></div>
+  <div class="ct">
+    <div class="tabs">
+      <button class="tb active" onclick="showDay('v',this)">🚗 Sáb 27 AM</button>
+      <button class="tb" onclick="showDay('s',this)">🎵 Sáb 27 PM</button>
+      <button class="tb" onclick="showDay('d',this)">🎵 Dom 28</button>
+      <button class="tb" onclick="showDay('l',this)">🏠 Lun 29</button>
+    </div>
+
+    <div id="dayv"><div class="il">
+      <div class="ii"><div class="it">08:30</div><div class="ib"><div class="ibt">🚗 Salida desde Pontevedra</div><div class="ibd">Llena el depósito. Activa Easy Toll en <a href="https://www.easytoll.pt" target="_blank">easytoll.pt</a>. Destino: <a href="https://www.google.com/maps/place/Rua+Portas+do+Minho+8,+4760-706+Ribeirao,+Vila+Nova+de+Famalicao,+Portugal" target="_blank">Rua Portas do Minho 8, Ribeirão</a>.</div></div></div>
+      <div class="ii"><div class="it">~10:00</div><div class="ib"><div class="ibt">☕ Parada — Viana do Castelo</div><div class="ibd"><a href="https://www.google.com/maps/search/caf%C3%A9+Viana+do+Castelo+centro" target="_blank">Café con vistas al Río Lima.</a> 20 min de descanso a mitad de ruta.</div></div></div>
+      <div class="ii"><div class="it">~10:25</div><div class="ib"><div class="ibt">🛣️ A3 → Nó Famalicão → Ribeirão</div><div class="ibd">Peaje electrónico ~8–9€. Salida Famalicão Norte → EN-14 dirección Ribeirão.</div></div></div>
+      <div class="ii"><div class="it">~10:30</div><div class="ib"><div class="ibt">🏡 Llegada al alojamiento</div><div class="ibd"><a href="https://www.google.com/maps/place/Rua+Portas+do+Minho+8,+4760-706+Ribeirao,+Vila+Nova+de+Famalicao,+Portugal" target="_blank">Abrir alojamiento en Maps.</a> Check-in desde las 14:00.</div></div></div>
+      <div class="ii"><div class="it">14:00</div><div class="ib"><div class="ibt">🍽️ Almuerzo en Famalicão</div><div class="ibd"><a href="https://www.google.com/maps/search/restaurante+almuerzo+Vila+Nova+de+Famalicao" target="_blank">Tascas portuguesas en Famalicão centro</a>. Bacalhau, arroz de pato, vinho verde.</div></div></div>
+      <div class="ii"><div class="it">16:00</div><div class="ib"><div class="ibt">🏰 Tarde libre — Guimarães o Braga</div><div class="ibd"><a href="https://www.google.com/maps/search/centro+historico+Guimaraes" target="_blank">Guimarães</a> o <a href="https://www.google.com/maps/search/Bom+Jesus+do+Monte+Braga" target="_blank">Bom Jesus, Braga</a>.</div></div></div>
+      <div class="ii"><div class="it">23:00</div><div class="ib"><div class="ibt">🌙 Vuelta al alojamiento</div><div class="ibd">Descanso. El Bloom empieza a las 12:00 y el trayecto son unos 30 min.</div></div></div>
+    </div></div>
+
+    <div id="days" style="display:none"><div class="il">
+      <div class="ii"><div class="it">08:30</div><div class="ib"><div class="ibt">☕ Desayuno — Padaria Ribeirão</div><div class="ibd"><a href="https://www.google.com/maps/search/padaria+pastelaria+Ribeirao+Vila+Nova+Famalicao" target="_blank">Padaria/pastelaria cerca del alojamiento.</a> Galão + pastel de nata + torrada.</div></div></div>
+      <div class="ii"><div class="it">11:00</div><div class="ib"><div class="ibt">🚗 Salida al Festival</div><div class="ibd"><a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8+Ribeirao+Braga/Parque+de+Avioso+Maia+Portugal" target="_blank">Ruta A7 → A3 Sur</a>. ~38 km · ~30 min.</div></div></div>
+      <div class="ii"><div class="it">12:00</div><div class="ib"><div class="ibt">🌸 BLOOM FESTIVAL — Día 1</div><div class="ibd">Apertura de puertas. Consulta cambios en <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank">Instagram oficial</a> y <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank">Shotgun</a>.</div></div></div>
+      <div class="ii"><div class="it">20:30</div><div class="ib"><div class="ibt">🎧 Dam Swindle</div><div class="ibd">House, Funk y Disco. Uno de los sets más esperados.</div></div></div>
+      <div class="ii"><div class="it">22:30</div><div class="ib"><div class="ibt">🎧 Carlita</div><div class="ibd">Melodic House y Techno. Set clave del sábado.</div></div></div>
+      <div class="ii"><div class="it">~01:00</div><div class="ib"><div class="ibt">🚗 Vuelta a Ribeirão</div><div class="ibd">A7/A3 Norte · ~30 min. Conducir solo si se está descansado.</div></div></div>
+    </div></div>
+
+    <div id="dayd" style="display:none"><div class="il">
+      <div class="ii"><div class="it">09:30</div><div class="ib"><div class="ibt">☕ Desayuno tranquilo en Famalicão</div><div class="ibd"><a href="https://www.google.com/maps/search/caf%C3%A9+desayuno+Vila+Nova+de+Famalicao" target="_blank">Cafetería en Famalicão centro.</a></div></div></div>
+      <div class="ii"><div class="it">11:00</div><div class="ib"><div class="ibt">🚗 Salida al Festival — Día 2</div><div class="ibd"><a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8+Ribeirao+Braga/Parque+de+Avioso+Maia+Portugal" target="_blank">Abrir ruta en Google Maps.</a></div></div></div>
+      <div class="ii"><div class="it">12:00</div><div class="ib"><div class="ibt">🌸 BLOOM FESTIVAL — Día 2</div><div class="ibd">Segundo día. Revisa horarios oficiales en Instagram y Shotgun.</div></div></div>
+      <div class="ii"><div class="it">20:30</div><div class="ib"><div class="ibt">🎧 Folamour</div><div class="ibd">House y Disco con mucha emoción y groove.</div></div></div>
+      <div class="ii"><div class="it">22:30</div><div class="ib"><div class="ibt">🎧 Gui Boratto — LIVE</div><div class="ibd">Cierre especial con electrónica melódica.</div></div></div>
+      <div class="ii"><div class="it">~00:00</div><div class="ib"><div class="ibt">🌟 Beltran — Closing Set</div><div class="ibd">Broche final del Bloom 2026.</div></div></div>
+      <div class="ii"><div class="it">~01:00</div><div class="ib"><div class="ibt">🚗 Vuelta a Ribeirão</div><div class="ibd">Última noche. Dejar todo preparado para el check-out.</div></div></div>
+    </div></div>
+
+    <div id="dayl" style="display:none"><div class="il">
+      <div class="ii"><div class="it">09:30</div><div class="ib"><div class="ibt">☕ Último desayuno en Ribeirão</div><div class="ibd"><a href="https://www.google.com/maps/search/padaria+Ribeirao+Braga" target="_blank">Padaria cercana.</a> Último pastel de nata.</div></div></div>
+      <div class="ii"><div class="it">11:00</div><div class="ib"><div class="ibt">🧳 Check-out</div><div class="ibd">Antes de las 11:00. Llaves en la caja de seguridad.</div></div></div>
+      <div class="ii"><div class="it">~11:30</div><div class="ib"><div class="ibt">🚗 Inicio del regreso</div><div class="ibd"><a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8+Ribeirao+Braga/Pontevedra+Spain" target="_blank">Ruta Ribeirão → Pontevedra.</a> A7 → A3 Norte → Valença → A55 → AP-9.</div></div></div>
+      <div class="ii"><div class="it">~12:30</div><div class="ib"><div class="ibt">☕ Parada de vuelta — Viana do Castelo</div><div class="ibd"><a href="https://www.google.com/maps/search/cafe+pastelaria+Viana+do+Castelo" target="_blank">Última parada en Portugal.</a></div></div></div>
+      <div class="ii"><div class="it">~14:00</div><div class="ib"><div class="ibt">🏠 Llegada a Pontevedra</div><div class="ibd">Casa dulce casa. 🌸 ¡Hasta el próximo Bloom!</div></div></div>
+    </div></div>
+  </div>
+</div>
+
+<!-- ══ TRANSPORTE ══ -->
+<div class="page" id="page-trans">
+  <div class="hero"><div class="htag">🚕 Movilidad</div><h1>Taxi & <span class="g">Descuentos</span></h1><p>Desde Ribeirão · Famalicão · Braga</p></div>
+  <div class="ct">
+    <div class="in"><strong>💡 Recomendación:</strong> Para el festival lo más práctico es el coche propio (~38 km, 30 min). Bolt y Uber tienen cobertura en Famalicão, Braga y zona Maia.</div>
+    <div class="trcg">
+      <div class="trc">
+        <div class="trb" style="color:var(--ac4)">⚡ Bolt</div>
+        <div class="trd">Disponible en Braga y Famalicão. Generalmente más económico que Uber.</div>
+        <div class="pbox"><div class="pbox-l">🎁 Nuevos — 30% OFF</div><div class="pbox-c">2 primeros viajes</div><div class="pbox-d">App → ☰ Menú → Promociones → código referido.</div><button class="cpybtn" onclick="copyTxt('Bolt: Menú → Promociones → referido 30%',this)">📋 Copiar guía</button></div>
+        <div class="br"><a href="https://bolt.eu/pt-pt/cities/braga/" target="_blank" class="ab bt">⚡ Bolt Braga/Famalicão</a></div>
+      </div>
+      <div class="trc">
+        <div class="trb">⬛ Uber</div>
+        <div class="trd">Disponible en Braga, Famalicão y Maia (festival).</div>
+        <div class="pbox"><div class="pbox-l">🎁 Nuevos Usuarios</div><div class="pbox-c">FTUBERUS2026</div><div class="pbox-d">30% 1er viaje (máx. ~8€). Cuenta → Wallet → Promociones.</div><button class="cpybtn" onclick="copyTxt('FTUBERUS2026',this)">📋 Copiar</button></div>
+        <div class="br">
+          <a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=Parque+de+Avioso+Maia+Portugal&dropoff[latitude]=41.2873&dropoff[longitude]=-8.6149" target="_blank" class="ab ub">⬛ Uber → Festival</a>
+          <a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=Rua+Portas+do+Minho+8+Ribeirao+Braga&dropoff[latitude]=41.3924&dropoff[longitude]=-8.5410" target="_blank" class="ab se" style="font-size:10px">Uber → Alojamiento</a>
+        </div>
+      </div>
+    </div>
+    <div class="sl" style="margin-bottom:8px">📍 Destinos rápidos</div>
+    <div class="cg">
+      <div class="card"><span class="ci">🎵</span><div class="cn">Al Festival (Parque Avioso)</div><div class="cd">~38 km · ~30 min · A7→A3 Sur.</div><div class="br"><a href="https://bolt.eu/pt-pt/cities/braga/" target="_blank" class="ab bt" style="font-size:10px;padding:5px 9px">⚡ Bolt</a><a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=Parque+de+Avioso+Maia&dropoff[latitude]=41.2873&dropoff[longitude]=-8.6149" target="_blank" class="ab ub" style="font-size:10px;padding:5px 9px">⬛ Uber</a><a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8+Ribeirao+Braga/Parque+de+Avioso+Maia+Portugal" target="_blank" class="ab ma" style="font-size:10px;padding:5px 9px">🗺 Maps</a></div></div>
+      <div class="card"><span class="ci">🏡</span><div class="cn">Al Alojamiento</div><div class="cd">Rua Portas do Minho 8, Ribeirão, Famalicão.</div><div class="br"><a href="https://bolt.eu/pt-pt/cities/braga/" target="_blank" class="ab bt" style="font-size:10px;padding:5px 9px">⚡ Bolt</a><a href="https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=Rua+Portas+do+Minho+8+Ribeirao+Braga&dropoff[latitude]=41.3924&dropoff[longitude]=-8.5410" target="_blank" class="ab ub" style="font-size:10px;padding:5px 9px">⬛ Uber</a><a href="https://www.google.com/maps/place/Rua+Portas+do+Minho+8,+4760-706+Ribeirao,+Vila+Nova+de+Famalicao,+Portugal" target="_blank" class="ab ma" style="font-size:10px;padding:5px 9px">📍 Maps</a></div></div>
+      <div class="card"><span class="ci">⛪</span><div class="cn">A Braga Centro</div><div class="cd">~18 km · ~20 min. Gastronomía y vida nocturna.</div><div class="br"><a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8+Ribeirao/Braga+centro+Portugal" target="_blank" class="ab ma" style="font-size:10px;padding:5px 9px">🗺 Maps</a></div></div>
+      <div class="card"><span class="ci">🏰</span><div class="cn">A Guimarães</div><div class="cd">~25 km · ~25 min. UNESCO. Vale mucho.</div><div class="br"><a href="https://www.google.com/maps/dir/Rua+Portas+do+Minho+8+Ribeirao/Guimaraes+Portugal" target="_blank" class="ab ma" style="font-size:10px;padding:5px 9px">🗺 Maps</a></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CÁMARAS ══ -->
+<div class="page" id="page-camaras">
+  <div class="hero"><div class="htag">📷 En Vivo</div><h1>Cámaras <span class="g">en Directo</span></h1><p>Porto y zona festival en tiempo real</p></div>
+  <div class="ct">
+    <div class="in"><strong>📡 Haz clic</strong> en cada cámara para abrirla en directo. Las de Porto Ribeira son las más estables.</div>
+    <div class="sl" style="margin-bottom:8px">🌊 Porto Ciudad</div>
+    <div class="cam-grid">
+      <div class="cam-card"><div class="cam-thumb" onclick="window.open('https://www.visitar-porto.com/en/images-videos/live-video.html','_blank')" style="height:150px;cursor:pointer"><div style="font-size:40px;color:var(--txm);display:flex;align-items:center;justify-content:center;height:100%;background:var(--s2)">🌉<div style="position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--ac2);animation:pulse 1.5s infinite"></div></div></div><div class="cam-info"><div class="cam-name">Ribeira & Río Duero</div><div class="cam-desc">Cámara PTZ en vivo. Puente Dom Luís I y Gaia.</div><a href="https://www.visitar-porto.com/en/images-videos/live-video.html" target="_blank" class="cam-btn">🔴 Ver directo</a><a href="https://www.webcamtaxi.com/en/portugal/porto/douro-river.html" target="_blank" class="cam-btn">🔴 Alt.</a></div></div>
+      <div class="cam-card"><div class="cam-thumb" onclick="window.open('https://es.worldcam.eu/webcams/europe/portugal/porto','_blank')" style="height:150px;cursor:pointer"><div style="font-size:40px;color:var(--txm);display:flex;align-items:center;justify-content:center;height:100%;background:var(--s2)">🗼<div style="position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--ac2);animation:pulse 1.5s infinite"></div></div></div><div class="cam-info"><div class="cam-name">Porto — WorldCam</div><div class="cam-desc">Múltiples cámaras del distrito de Porto.</div><a href="https://es.worldcam.eu/webcams/europe/portugal/porto" target="_blank" class="cam-btn">🔴 Ver</a><a href="https://tabi.cam/es/portugal/porto-district-webcams/" target="_blank" class="cam-btn">🔴 Directorio</a></div></div>
+      <div class="cam-card"><div class="cam-thumb" onclick="window.open('https://www.youtube.com/results?search_query=Maia+Porto+webcam+live','_blank')" style="height:150px;cursor:pointer"><div style="font-size:40px;color:var(--txm);display:flex;align-items:center;justify-content:center;height:100%;background:var(--s2)">🌳<div style="position:absolute;top:8px;right:8px;width:7px;height:7px;border-radius:50%;background:var(--ac2);animation:pulse 1.5s infinite"></div></div></div><div class="cam-info"><div class="cam-name">Maia / Parque Avioso</div><div class="cam-desc">Zona del festival. Búsqueda en YouTube.</div><a href="https://www.youtube.com/results?search_query=Maia+Porto+webcam+live+2026" target="_blank" class="cam-btn">🔴 YouTube</a><a href="https://www.google.com/maps/place/Parque+de+Avioso,+Maia" target="_blank" class="cam-btn">📍 Maps</a></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CHAT (Grupo + Bloomer AI) ══ -->
+<div class="page" id="page-chat">
+  <div class="ch-head">
+    <div style="font-size:20px">💬</div>
+    <div class="ch-info"><h3>Chat del Viaje + 🌸 Bloomer</h3><p id="chSub">Miguel & Javi · Asistente Bloomer disponible</p></div>
+    <div class="ch-avs" id="chAvs"></div>
+  </div>
+  <div class="ch-msgs" id="chMsgs">
+    <div class="msys">🌸 Chat del Viaje — Bloom Porto 2026</div>
+    <div class="mw">
+      <div class="mav" style="background:rgba(200,240,100,.2);color:var(--ac)">M</div>
+      <div class="mc"><div class="ms" style="color:var(--ac)">Miguel</div><div class="mb">¡Tenemos alojamiento en Ribeirão! El plan está listo. ¿Todo OK, Javi? 🏡</div><div class="mt">Hoy · 10:30</div></div>
+    </div>
+    <div class="mw">
+      <div class="mav" style="background:rgba(240,100,150,.2);color:var(--ac2)">J</div>
+      <div class="mc"><div class="ms" style="color:var(--ac2)">Javi</div><div class="mb">¡Perfecto! Ya tengo ganas del Bloom 🎵🔥</div><div class="mt">Hoy · 10:32</div></div>
+    </div>
+    <!-- BLOOMER intro -->
+    <div class="msys" style="background:rgba(200,240,100,.1);color:var(--ac);border:1px solid rgba(200,240,100,.2);border-radius:999px;padding:4px 14px">🌸 Bloomer está aquí para ayudaros</div>
+    <div class="mw bloomer-msg">
+      <div class="mav" style="background:linear-gradient(135deg,var(--ac),var(--ac4));color:#0a0a0f;font-size:11px">🌸</div>
+      <div class="mc"><div class="ms" style="color:var(--ac)">Bloomer</div><div class="mb" style="background:linear-gradient(135deg,rgba(200,240,100,.12),rgba(240,200,100,.08));border-color:rgba(200,240,100,.3)">¡Hola Miguel y Javi! 🌸 Soy <strong>Bloomer</strong>, vuestro asistente del festival. Estoy al tanto de todo lo del Bloom Porto 2026.<br><br>Puedo ayudaros con: horarios de artistas, clima, gastronomía, ruta, alojamiento, precios, descuentos y cualquier duda. ¡Preguntadme!</div><div class="mt">Ahora</div></div>
+    </div>
+    <div class="msys">Escribe o habla a Bloomer 🌸 para resolver cualquier duda</div>
+  </div>
+  <!-- CHAT SELECTOR + BLOOMER TOGGLE -->
+  <div style="padding:6px 12px;background:var(--s2);border-top:1px solid var(--bd);display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+    <select id="chWho" style="background:var(--s1);border:1px solid var(--bd2);border-radius:999px;padding:0 9px;color:var(--tx);font-size:11px;outline:none;cursor:pointer;height:28px;flex-shrink:0"></select>
+    <button onclick="setMsgMode('group')" id="btnGroup" class="ab se" style="font-size:10px;padding:4px 10px;background:rgba(200,240,100,.1);border-color:var(--ac);color:var(--ac)">👥 Grupo</button>
+    <button onclick="setMsgMode('bloomer')" id="btnBloomer" class="ab se" style="font-size:10px;padding:4px 10px">🌸 Bloomer</button>
+    <button onclick="startVoice()" id="voiceBtn" class="ab se" style="font-size:13px;padding:4px 10px" title="Hablar a Bloomer">🎤</button>
+  </div>
+  <div class="ch-in" style="padding-top:7px">
+    <input class="ch-inp" id="chIn" placeholder="Escribe al grupo o pregunta a Bloomer..." onkeydown="if(event.key==='Enter')sendMsg()">
+    <button class="ch-send" onclick="sendMsg()"><svg viewBox="0 0 24 24" fill="none" stroke="#0a0a0f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></button>
+  </div>
+</div>
+
+</main>
+
+<!-- ══ SPOTIFY PLAYER (barra inferior ocultable) ══ -->
+<div id="spPlayer" style="position:fixed;bottom:0;left:0;right:0;background:rgba(10,10,15,.96);border-top:1px solid rgba(200,240,100,.25);backdrop-filter:blur(16px);z-index:190;padding:7px 14px;display:flex;align-items:center;gap:9px;height:62px;">
+  <span style="font-size:18px;flex-shrink:0">🎵</span>
+  <div style="flex:1;min-width:0">
+    <div id="spTitle" style="font-family:var(--fh);font-size:10px;font-weight:700;color:var(--ac);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">🌸 Bloom Trip Playlist — Spotify</div>
+    <div id="spSub" style="font-size:9px;color:var(--txm)">Pulsa ▶ para mostrar el reproductor oficial</div>
+    <div class="sp-note">Para temas completos, abre Spotify e inicia sesión. El navegador no permite reproducir Spotify completo sin su reproductor oficial.</div>
+  </div>
+  <div id="spProg" class="sp-mobile-hide" style="flex:1;max-width:120px;height:3px;background:var(--s2);border-radius:999px;overflow:hidden;flex-shrink:0"><div id="spProgFill" style="height:100%;background:var(--ac);border-radius:999px;width:0%;transition:width 1s linear"></div></div>
+  <button onclick="spToggle()" id="spPlayBtn" style="width:34px;height:34px;border-radius:50%;background:var(--ac);border:none;cursor:pointer;font-size:13px;flex-shrink:0;transition:transform .2s">▶</button>
+  <a href="https://open.spotify.com/playlist/37i9dQZF1E4Ew1ipNl7XYP?si=r1eTr7MgRN-DXApXVWSoLg" target="_blank" style="font-size:9px;font-weight:700;color:var(--txm);text-decoration:none;border:1px solid var(--bd);padding:3px 7px;border-radius:999px;white-space:nowrap;transition:all .2s;flex-shrink:0">Spotify ↗</a>
+  <button onclick="spHide()" aria-label="Ocultar reproductor" style="background:none;border:none;color:var(--txd);cursor:pointer;font-size:15px;flex-shrink:0;padding:3px">✕</button>
+</div>
+<button id="spMiniBtn" onclick="spShow()" aria-label="Mostrar reproductor">🎵</button>
+
+<!-- Spotify iframe (oficial; requiere sesión de Spotify para reproducción completa) -->
+<div id="spIframeWrap" style="display:none;position:fixed;bottom:62px;left:0;right:0;z-index:189;height:92px;background:var(--s1);border-top:1px solid var(--bd)">
+  <iframe id="spFrame" src="https://open.spotify.com/embed/playlist/37i9dQZF1E4Ew1ipNl7XYP?utm_source=generator&theme=0" width="100%" height="92" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div>
+
+<style>
+/* Player bottom margin so content isn't hidden */
+.main{padding-bottom:58px}
+/* Camera pulse */
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.4)}}
+.cam-thumb{position:relative}
+/* BLOOMER message style */
+.bloomer-msg .mb{background:linear-gradient(135deg,rgba(200,240,100,.12),rgba(240,200,100,.08))!important;border-color:rgba(200,240,100,.3)!important;color:var(--tx)!important}
+/* Voice button pulsing */
+.voice-active{animation:vcPulse 1s infinite;background:rgba(240,100,150,.2)!important;border-color:var(--ac2)!important;color:var(--ac2)!important}
+@keyframes vcPulse{0%,100%{box-shadow:0 0 0 0 rgba(240,100,150,.4)}70%{box-shadow:0 0 0 8px transparent}}
+.cam-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-bottom:16px}
+.cam-card{background:var(--s1);border:1px solid var(--bd);border-radius:13px;overflow:hidden;transition:all .22s}
+.cam-card:hover{border-color:rgba(200,240,100,.3);transform:translateY(-2px)}
+.cam-name{font-family:var(--fh);font-size:12px;font-weight:700;margin-bottom:2px}
+.cam-desc{font-size:10px;color:var(--txm);margin-bottom:7px}
+.cam-btn{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:600;color:var(--ac2);text-decoration:none;border:1px solid rgba(240,100,150,.3);padding:3px 8px;border-radius:999px;margin-right:4px;transition:all .2s}
+.cam-btn:hover{background:rgba(240,100,150,.1)}
+.cam-info{padding:10px 12px}
+.trcg{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:11px;margin-bottom:16px}
+.trc{background:var(--s1);border:1px solid var(--bd);border-radius:16px;padding:18px}
+.trb{font-family:var(--fh);font-size:18px;font-weight:800;margin-bottom:3px}
+.trd{font-size:11px;color:var(--txm);margin-bottom:11px}
+.pbox{background:rgba(200,240,100,.07);border:1px solid rgba(200,240,100,.2);border-radius:8px;padding:9px;margin-bottom:9px}
+.pbox-l{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--ac);margin-bottom:4px}
+.pbox-c{font-family:var(--fh);font-size:15px;font-weight:800;color:var(--ac)}
+.pbox-d{font-size:10px;color:var(--txm);margin-top:2px}
+.cpybtn{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:600;padding:2px 8px;border-radius:999px;background:rgba(200,240,100,.1);color:var(--ac);cursor:pointer;border:none;margin-top:4px}
+@media(max-width:768px){.cam-grid{grid-template-columns:1fr}.trcg{grid-template-columns:1fr}}
+</style>
+
+<script>
+// ═══════ STATE ═══════
+const CLRS=[{c:'var(--ac)',bg:'rgba(200,240,100,.2)'},{c:'var(--ac2)',bg:'rgba(240,100,150,.2)'},{c:'var(--ac3)',bg:'rgba(100,200,240,.2)'},{c:'var(--ac4)',bg:'rgba(240,200,100,.2)'}];
+let travelers=[{id:'miguel',name:'Miguel',c:CLRS[0].c,bg:CLRS[0].bg,ini:'M'},{id:'javi',name:'Javi',c:CLRS[1].c,bg:CLRS[1].bg,ini:'J'}];
+let expenses=[],curPage='home',badgeN=0,wxTimer=null,wxDone=false,wxZone='ribeirao';
+let msgMode='group'; // 'group' or 'bloomer'
+let spPlaying=false,spInterval=null,spPct=0;
+
+// ZONES
+const ZONES={
+  ribeirao:{lat:41.3924,lon:-8.5410,label:'📍 Ribeirão, Vila Nova de Famalicão'},
+  maia:{lat:41.2380,lon:-8.6243,label:'📍 Maia, Porto (Festival)'}
+};
+
+// WMO weather codes
+const WMO={0:'☀️ Despejado',1:'🌤️ Mayormente despejado',2:'⛅ Parcialmente nublado',3:'☁️ Nublado',45:'🌫️ Niebla',48:'🌫️ Niebla espesa',51:'🌦️ Llovizna ligera',53:'🌦️ Llovizna',55:'🌧️ Llovizna intensa',61:'🌧️ Lluvia ligera',63:'🌧️ Lluvia moderada',65:'🌧️ Lluvia intensa',80:'🌦️ Chubascos',81:'🌧️ Chubascos mod.',82:'⛈️ Chubascos fuertes',95:'⛈️ Tormenta',99:'⛈️ Tormenta fuerte'};
+function wxE(c){const s=WMO[c]||'🌡️ Variable';return s.split(' ')[0];}
+function wxD(c){const s=WMO[c]||'🌡️ Variable';return s.substring(s.indexOf(' ')+1);}
+function pLv(mm){if(!mm||mm<=0)return null;if(mm<2)return{l:'Lluvia ligera',i:'🌦️'};if(mm<10)return{l:'Lluvia moderada',i:'🌧️'};return{l:'Lluvia intensa',i:'⛈️'};}
+
+// ═══════ BLOOM PRO: SECURITY, STORAGE & PWA HELPERS ═══════
+const BLOOM_APP_VERSION='PRO-2026.06.12';
+const BLOOM_PIN='BLOOM2026';
+const BLOOM_STORAGE='bloom_trip_pro_state_v1';
+
+function escapeHTML(v){
+  return String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+}
+function saveState(){
+  try{localStorage.setItem(BLOOM_STORAGE,JSON.stringify({travelers,expenses,updatedAt:new Date().toISOString()}));}catch(e){}
+}
+function loadSavedState(){
+  try{
+    const raw=localStorage.getItem(BLOOM_STORAGE);
+    if(!raw)return;
+    const data=JSON.parse(raw);
+    if(Array.isArray(data.travelers)&&data.travelers.length){travelers=data.travelers;}
+    if(Array.isArray(data.expenses)){expenses=data.expenses.map(e=>({...e,amt:Number(e.amt)||0}));}
+  }catch(e){}
+}
+function initPinGate(){
+  const gate=document.getElementById('pinGate');
+  if(!gate)return;
+  if(localStorage.getItem('bloom_pin_ok')==='1'){gate.style.display='none';return;}
+  gate.style.display='flex';
+  setTimeout(()=>{const i=document.getElementById('pinInput');if(i)i.focus();},100);
+}
+function unlockApp(){
+  const i=document.getElementById('pinInput'),msg=document.getElementById('pinMsg'),gate=document.getElementById('pinGate');
+  const v=(i?.value||'').trim().toUpperCase();
+  if(v===BLOOM_PIN){
+    localStorage.setItem('bloom_pin_ok','1');
+    if(gate)gate.style.display='none';
+    showToast('🌸 Acceso concedido');
+  }else{
+    if(msg)msg.textContent='PIN incorrecto';
+    if(i){i.value='';i.focus();}
+  }
+}
+function lockApp(){localStorage.removeItem('bloom_pin_ok');initPinGate();}
+function showToast(msg){
+  let t=document.getElementById('bloomToast');
+  if(!t){t=document.createElement('div');t.id='bloomToast';t.style.cssText='position:fixed;left:50%;bottom:74px;transform:translateX(-50%);z-index:10001;background:rgba(17,17,24,.96);border:1px solid rgba(200,240,100,.25);color:var(--tx);padding:9px 14px;border-radius:999px;font-size:12px;box-shadow:0 8px 30px rgba(0,0,0,.35);transition:opacity .25s;';document.body.appendChild(t);}
+  t.textContent=msg;t.style.opacity='1';clearTimeout(t._timer);t._timer=setTimeout(()=>t.style.opacity='0',2400);
+}
+function initConnectionBadge(){
+  let b=document.getElementById('connBadge');
+  if(!b){b=document.createElement('button');b.id='connBadge';b.type='button';b.onclick=()=>showToast(navigator.onLine?'✅ Conectado':'📴 Modo offline: datos locales disponibles');b.style.cssText='position:fixed;right:12px;top:12px;z-index:350;background:rgba(17,17,24,.92);border:1px solid var(--bd2);border-radius:999px;padding:6px 10px;color:var(--txm);font-size:10px;font-weight:700;backdrop-filter:blur(12px);cursor:pointer;';document.body.appendChild(b);}
+  const upd=()=>{b.textContent=navigator.onLine?'🟢 Online':'⚫ Offline';b.style.color=navigator.onLine?'var(--ac)':'var(--ac4)';};
+  upd();window.addEventListener('online',upd);window.addEventListener('offline',upd);
+}
+function registerSW(){
+  if('serviceWorker' in navigator && location.protocol!=='file:'){
+    window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').then(()=>console.log('Bloom SW registrado')).catch(()=>{}));
+  }
+}
+function initKeyboardShortcuts(){
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Enter' && document.getElementById('pinGate')?.style.display==='flex'){unlockApp();}
+    if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();SP('chat');setTimeout(()=>document.getElementById('chIn')?.focus(),120);}
+  });
+}
+
+function cleanupAccidentalRawAppend(){
+  // Si por error se pega manifest.json, README.md o sw.js dentro del HTML,
+  // Safari lo muestra como texto al final. Esto lo elimina automáticamente.
+  try{
+    [...document.body.childNodes].forEach(n=>{
+      if(n.nodeType===3 && n.textContent && n.textContent.trim().length>40){n.remove();}
+    });
+  }catch(e){}
+}
+
+function initProductionFeatures(){
+  cleanupAccidentalRawAppend();
+  setTimeout(cleanupAccidentalRawAppend,600);
+  initPinGate();
+  initConnectionBadge();
+  registerSW();
+  initKeyboardShortcuts();
+  console.log('Bloom Trip '+BLOOM_APP_VERSION);
+}
+
+// ═══════ NAV ═══════
+function SP(id){
+  const pages=[...document.querySelectorAll('main.main > .page')];
+  let pg=document.getElementById('page-'+id);
+  if(!pg){console.warn('Sección no encontrada:',id);return;}
+  pages.forEach(p=>{
+    p.classList.remove('active');
+    p.style.setProperty('display','none','important');
+    p.setAttribute('aria-hidden','true');
+  });
+  pg.classList.add('active');
+  pg.style.setProperty('display',id==='chat'?'flex':'block','important');
+  pg.setAttribute('aria-hidden','false');
+  if(id==='chat'){badgeN=0;updBadge();setTimeout(scrollChat,80);}
+  if(id==='tiempo'){wxDone=false;loadWx(false);}
+  curPage=id;
+  document.querySelectorAll('.ni').forEach(n=>{
+    n.classList.remove('active');
+    const on=n.getAttribute('onclick')||'';
+    if(on.includes("'"+id+"'"))n.classList.add('active');
+  });
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(window.innerWidth<=768)closeSB();
+}
+function toggleSB(){document.getElementById('sb').classList.toggle('open');document.getElementById('sbOv').classList.toggle('open');}
+function closeSB(){document.getElementById('sb').classList.remove('open');document.getElementById('sbOv').classList.remove('open');}
+
+// ═══════ TRAVELERS ═══════
+function renderTravelers(){
+  const tvList=document.getElementById('tvList');
+  if(tvList)tvList.innerHTML=travelers.map(t=>`<div class="tv-chip"><div class="tv-av" style="background:${t.bg};color:${t.c}">${t.ini}</div><span class="tv-name">${t.name}</span></div>`).join('')+'<div class="tv-chip"><div class="tv-av" style="background:rgba(200,240,100,.18);color:var(--ac);border:1px solid rgba(200,240,100,.4)">🌸</div><span class="tv-name">Bloomer <span style="font-size:9px;color:var(--txd)">· asistente</span></span></div>';
+  const names=travelers.map(t=>t.name).join(' & ');
+  const hn=document.getElementById('heroNames');if(hn)hn.textContent=names;
+  const cs=document.getElementById('chSub');if(cs)cs.textContent=names+' · Asistente Bloomer disponible';
+  const cw=document.getElementById('chWho');if(cw)cw.innerHTML=travelers.map(t=>`<option value="${t.id}">${t.name}</option>`).join('');
+  const ep=document.getElementById('exP');if(ep)ep.innerHTML=travelers.map(t=>`<option value="${t.id}">${t.name}</option>`).join('')+'<option value="compartido">Compartido</option>';
+  const ca=document.getElementById('chAvs');if(ca)ca.innerHTML=travelers.map(t=>`<div class="av" style="background:${t.bg};color:${t.c};width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;margin-left:-4px;border:2px solid var(--s1)">${t.ini}</div>`).join('')+'<div class="av" style="background:rgba(200,240,100,.18);color:var(--ac);width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;margin-left:-4px;border:2px solid var(--s1)">🌸</div>';
+  const lT0=document.getElementById('lT0');if(lT0&&travelers[0])lT0.textContent=travelers[0].name+' pagó';
+  const lT1=document.getElementById('lT1');if(lT1&&travelers[1])lT1.textContent=travelers[1].name+' pagó';
+}
+function renderTvModal(){
+  const b=document.getElementById('tvBody');if(!b)return;
+  b.innerHTML=travelers.map((t,i)=>`<div class="tv-mr"><div class="av" style="background:${t.bg};color:${t.c};width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex-shrink:0">${t.ini}</div><input class="tv-ei" value="${t.name}" onchange="upTv(${i},this.value)">${travelers.length>1?`<button class="rm-btn" onclick="rmTv(${i})">✕</button>`:''}</div>`).join('');
+  document.getElementById('tvNew').value='';
+}
+function upTv(i,v){if(!v.trim())return;travelers[i].name=v.trim();travelers[i].ini=v.trim()[0].toUpperCase();renderTravelers();saveState();}
+function rmTv(i){travelers.splice(i,1);renderTvModal();renderTravelers();saveState();}
+function saveTravelers(){const nv=document.getElementById('tvNew').value.trim();if(nv){const ci=travelers.length%CLRS.length;travelers.push({id:'tv_'+Date.now(),name:nv,ini:nv[0].toUpperCase(),c:CLRS[ci].c,bg:CLRS[ci].bg});}saveState();renderTravelers();closeModal('moTv');renderExpenses();}
+
+// ═══════ CHAT (Grupo + Bloomer) ═══════
+function setMsgMode(mode){
+  msgMode=mode;
+  const bg=document.getElementById('btnGroup');const bb=document.getElementById('btnBloomer');
+  if(bg&&bb){
+    if(mode==='group'){bg.style.background='rgba(200,240,100,.1)';bg.style.borderColor='var(--ac)';bg.style.color='var(--ac)';bb.style.background='';bb.style.borderColor='';bb.style.color='';}
+    else{bb.style.background='rgba(200,240,100,.1)';bb.style.borderColor='var(--ac)';bb.style.color='var(--ac)';bg.style.background='';bg.style.borderColor='';bg.style.color='';}
+  }
+  const inp=document.getElementById('chIn');
+  if(inp)inp.placeholder=mode==='bloomer'?'Pregunta a Bloomer... 🌸':'Escribe al grupo...';
+}
+
+async function sendMsg(){
+  const inp=document.getElementById('chIn');if(!inp)return;
+  const txt=inp.value.trim();if(!txt)return;
+  inp.value='';
+
+  if(msgMode==='bloomer'){
+    addChatMsg({name:'Tú',c:'var(--ac)',ini:'👤'},txt,true);
+    const typing=addTypingIndicator();
+    const reply=await askBloomer(txt);
+    typing.remove();
+    addBloomerMsg(reply);
+  } else {
+    const sid=document.getElementById('chWho').value;
+    const snd=travelers.find(t=>t.id===sid)||travelers[0];
+    addChatMsg(snd,txt,true);
+    if(curPage!=='chat'){badgeN++;updBadge();}
+  }
+}
+
+function addChatMsg(snd,txt,isMine){
+  const div=document.createElement('div');
+  div.className='mw'+(isMine?' me':'');
+  const safeTxt=escapeHTML(txt).replace(/\n/g,'<br>');
+  div.innerHTML=`<div class="mav" style="background:${snd.bg||'var(--s2)'};color:${snd.c||'var(--tx)'}">${escapeHTML(snd.ini||'?')}</div><div class="mc"><div class="ms" style="color:${snd.c||'var(--tx)'}">${escapeHTML(snd.name||'')}</div><div class="mb">${safeTxt}</div><div class="mt">${new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}</div></div>`;
+  document.getElementById('chMsgs').appendChild(div);
+  scrollChat();
+}
+
+function addBloomerMsg(txt){
+  const div=document.createElement('div');
+  div.className='mw bloomer-msg';
+  div.innerHTML=`<div class="mav" style="background:linear-gradient(135deg,var(--ac),var(--ac4));color:#0a0a0f;font-size:11px">🌸</div><div class="mc"><div class="ms" style="color:var(--ac)">Bloomer</div><div class="mb" style="background:linear-gradient(135deg,rgba(200,240,100,.12),rgba(240,200,100,.08));border:1px solid rgba(200,240,100,.3);color:var(--tx)">${txt}</div><div class="mt">${new Date().toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})}</div></div>`;
+  document.getElementById('chMsgs').appendChild(div);
+  scrollChat();
+}
+
+function addTypingIndicator(){
+  const div=document.createElement('div');
+  div.className='mw bloomer-msg';
+  div.id='bloomerTyping';
+  div.innerHTML=`<div class="mav" style="background:linear-gradient(135deg,var(--ac),var(--ac4));color:#0a0a0f;font-size:11px">🌸</div><div class="mc"><div class="ms" style="color:var(--ac)">Bloomer</div><div class="mb" style="background:rgba(200,240,100,.08);border:1px solid rgba(200,240,100,.2);color:var(--txm)">✨ Escribiendo...</div></div>`;
+  document.getElementById('chMsgs').appendChild(div);
+  scrollChat();
+  return div;
+}
+
+// ═══════ BLOOMER LOCAL AI (seguro, sin API key en navegador) ═══════
+async function askBloomer(question){
+  // Versión PRO: no se llama a APIs privadas desde el cliente.
+  // Esto evita exponer claves y garantiza funcionamiento offline.
+  await new Promise(r=>setTimeout(r,260));
+  return bloomerLocal(question);
+}
+
+// ═══════ BLOOMER LOCAL BRAIN (funciona sin internet) ═══════
+function bloomerLocal(q){
+  const t = q.toLowerCase();
+  const has = (...ws) => ws.some(w => t.includes(w));
+
+  if(has('hola','buenas','hey','qué tal','que tal','hi'))
+    return '¡Hola! 🌸 Soy Bloomer, vuestro asistente del Bloom 2026. Preguntadme por la <strong>ruta</strong>, los <strong>peajes</strong>, el <strong>tiempo</strong>, los <strong>horarios</strong>, dónde <strong>comer</strong>, el <strong>alojamiento</strong> o lo que necesitéis. 🎵';
+
+  if(has('horario','actuacion','actuación','cuándo toca','cuando toca','lineup','line up','line-up'))
+    return '🕐 Los horarios oficiales por escenario <strong>aún no se han publicado</strong>. Suelen salir 1–2 semanas antes del festival. Compruébalo en <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" style="color:var(--ac3)">@bloomfest.pt</a> o en <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank" style="color:var(--ac3)">Shotgun</a>. Lo que sí sé: Sáb 12:00–00:00 y Dom 12:00–00:00, con Carlita, Folamour, Gui Boratto, Dam Swindle y Beltran como cabezas de cartel. 🎧';
+
+  if(has('ruta','camino','cómo llego','como llego','carretera','autopista','conducir','viaje en coche'))
+    return '🚗 <strong>Ruta Pontevedra → Ribeirão (~145 km · 1h 35min):</strong><br>1️⃣ AP-9 Sur hasta Tui (~2,50€ peaje)<br>2️⃣ Cruce Tui–Valença (gratis)<br>3️⃣ A3 Portugal hacia Porto (~8–9€ peaje electrónico)<br>4️⃣ Nó A3/A7 → salida Famalicão → EN-14 hasta Ribeirão<br><br>💡 Parada recomendada: <strong>Viana do Castelo</strong>, a mitad de ruta. ¡Café con vistas al Lima!';
+
+  if(has('peaje','toll','easytoll','matrícula','matricula','multa'))
+    return '🛣️ <strong>Peajes:</strong> AP-9 España ~2,50€ · A3 Portugal ~8–9€ por trayecto (electrónico, sin barreras).<br><br>⚠️ <strong>Importante:</strong> registra la matrícula en <a href="https://www.easytoll.pt" target="_blank" style="color:var(--ac3)">easytoll.pt</a> ANTES de entrar a Portugal, o compra una TollCard en la gasolinera CEPSA de la A3 (km 23). Sin registro = multa por correo. Total peajes ida+vuelta: ~21€.';
+
+  if(has('tiempo','clima','lluvia','llover','temperatura','calor','frío','frio','meteo'))
+    return '🌤️ Junio en la zona: máximas ~22–24°C, mínimas ~14°C, muy poca lluvia (~4 días al mes). Para el dato en vivo y la previsión exacta del festival, abre la sección <strong>🌤️ Tiempo en Vivo</strong> de la app — se actualiza cada 30 min con datos de Open-Meteo. Si va a llover, ahí verás la hora estimada y los mm. 🌂';
+
+  if(has('aloj','apartamento','casa','airbnb','check','dormir','ribeirão','ribeirao'))
+    return '🏡 <strong>Vuestro alojamiento:</strong> Rua Portas do Minho 8, Ribeirão, Vila Nova de Famalicão (Braga).<br>· 160 m² · 3 habitaciones · terraza · ⭐5.0<br>· Check-in desde 14:00 · Check-out 11:00<br>· Entrada autónoma con caja de seguridad<br>· Al festival: ~38 km (~30 min por A7→A3)<br><a href="https://www.airbnb.es/rooms/1638345365020510513" target="_blank" style="color:var(--ac3)">Ver en Airbnb →</a>';
+
+  if(has('comer','cenar','restaurante','almuerzo','almorzar','hambre','comida'))
+    return '🍽️ <strong>Para comer cerca:</strong><br>· <strong>Famalicão centro</strong> (8 km): tascas con menú do dia 8–12€<br>· <strong>Braga</strong> (18 km): gastrotascas del casco histórico, Café Vianna (desde 1882)<br>· <strong>Guimarães</strong> (25 km): restaurantes medievales, muy buen precio<br>💰 Truco: el "prato do dia" entre semana es la mejor relación calidad-precio de Portugal. Mira la sección 🍽️ Comer & Beber de la app.';
+
+  if(has('desayun','café','cafe','pastel de nata','brunch'))
+    return '☕ <strong>Desayuno:</strong> las padarias/pastelarias de la Av. Portas do Minho (a 2 min del alojamiento) abren desde las 7:30. Pide un <strong>galão + pastel de nata + torrada</strong> — el desayuno portugués perfecto. En Braga, el Café Vianna (1882) es historia pura. 💰 La bica en barra cuesta menos que en mesa.';
+
+  if(has('taxi','bolt','uber','transporte'))
+    return '🚕 <strong>Taxi:</strong> Bolt y Uber funcionan en Braga, Famalicão y Maia. Bolt suele ser más barato.<br>🎁 Uber nuevos usuarios: código <strong>FTUBERUS2026</strong> (30% primer viaje).<br>🎁 Bolt: 30% en 2 primeros viajes con código de referido.<br>Para el festival lo más práctico es el coche (~30 min) — hay parking en Parque de Avioso.';
+
+  if(has('gasto','dinero','presupuesto','cuánto cuesta','cuanto cuesta','coste','precio total'))
+    return '💸 <strong>Presupuesto estimado por persona:</strong><br>· Coche (gasoil+peajes ÷2): ~26€<br>· Alojamiento (÷2): ~45–70€<br>· Entradas festival: ~40–60€<br>· Comida 3 días: ~60€<br>· Extras: ~35€<br><strong>Total: ~210–250€/persona</strong><br>💡 Usad la sección 💸 Gastos de la app para apuntar todo y ver quién debe a quién.';
+
+  if(has('entrada','ticket','comprar'))
+    return '🎟 Las entradas se compran en <a href="https://shotgun.live/es/festivals/bloom-birthday-weekend-june-27-28" target="_blank" style="color:var(--ac3)">Shotgun</a>. ¡No esperéis al último día, los festivales open-air se agotan! También hay botón directo en la sección 🎵 Festival de la app.';
+
+  if(has('cambio','novedad','noticias','aviso','actualiza'))
+    return '📡 Para cambios y novedades del festival, vigilad <a href="https://www.instagram.com/bloomfest.pt/?hl=es" target="_blank" style="color:var(--ac3)">@bloomfest.pt</a> — es donde anuncian todo primero (horarios, cambios de cartel, normas). Yo no puedo conectarme solo desde el archivo instalado, pero ese enlace y Shotgun siempre tienen lo último. 🌸';
+
+  if(has('visitar','ver','monumento','turismo','guimarães','guimaraes','braga','bom jesus'))
+    return '🗺️ <strong>Qué ver cerca:</strong><br>· <strong>Bom Jesus do Monte</strong> (Braga, 18 km): santuario UNESCO, gratis. Baja en el funicular de agua (~2€)<br>· <strong>Guimarães</strong> (25 km): castillo (~2€) y casco medieval UNESCO — la cuna de Portugal<br>· <strong>Porto</strong> (45 km): Ribeira, Torre dos Clérigos, puente Dom Luís I<br>💰 Comprad entradas online: más barato y sin colas.';
+
+  if(has('parada','descanso','parar','viana'))
+    return '☕ <strong>Parada recomendada:</strong> Viana do Castelo, a mitad de la A3 (~km 65). Ciudad preciosa con café en terraza junto al Río Lima y la Basílica de Santa Luzia en la colina. Gasolineras BP/GALP en la salida. 20 min perfectos. 🌊';
+
+  if(has('instalar','descargar','iphone','android','app','compartir','enviar'))
+    return '📲 Pulsa <strong>"📲 Instalar / Compartir App"</strong> abajo en el menú lateral. Tienes 2 opciones: <strong>A)</strong> tocar el archivo en la app Archivos (funciona ya, sin instalar) o <strong>B)</strong> subirlo gratis a tiiny.host para tener icono 🌸 en pantalla de inicio y compartirla con Javi por un simple link de WhatsApp. ¡La B es la recomendada!';
+
+  if(has('música','musica','spotify','playlist','escuchar','canciones'))
+    return '🎵 Tenéis el reproductor de Spotify abajo con la playlist del festival. Y en la sección 🎵 Festival, cada artista tiene enlace directo a su perfil de Spotify. Carlita y Folamour son imprescindibles para ir calentando. 🔥';
+
+  if(has('gracias','genial','perfecto','guay','crack'))
+    return '¡De nada! 🌸 Para eso estoy. ¡Va a ser un findesemana épico en el Bloom! Si necesitáis algo más, aquí me tenéis. 🎵';
+
+  return '🌸 Mmm, eso no lo tengo claro del todo. Puedo ayudarte con: <strong>ruta y peajes</strong> 🚗 · <strong>tiempo</strong> 🌤️ · <strong>horarios del festival</strong> 🕐 · <strong>dónde comer</strong> 🍽️ · <strong>alojamiento</strong> 🏡 · <strong>taxi</strong> 🚕 · <strong>gastos</strong> 💸 · <strong>qué visitar</strong> 🗺️ · <strong>instalar la app</strong> 📲. ¡Pregúntame con esas palabras!';
+}
+
+// ═══════ VOICE INPUT (Web Speech API) ═══════
+let voiceRecognition = null;
+let voiceActive = false;
+
+function startVoice(){
+  const btn = document.getElementById('voiceBtn');
+  if(!('webkitSpeechRecognition' in window) && !('SpeechRecognition' in window)){
+    addBloomerMsg('🎤 Lo siento, tu navegador no soporta reconocimiento de voz. Prueba con Safari en iOS o Chrome en Android.');
+    return;
+  }
+  if(voiceActive){
+    voiceActive=false;
+    if(voiceRecognition)voiceRecognition.stop();
+    if(btn){btn.textContent='🎤';btn.classList.remove('voice-active');}
+    return;
+  }
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  voiceRecognition = new SR();
+  voiceRecognition.lang = 'es-ES';
+  voiceRecognition.continuous = false;
+  voiceRecognition.interimResults = false;
+  voiceActive = true;
+  if(btn){btn.textContent='🔴';btn.classList.add('voice-active');}
+  // Auto switch to Bloomer mode for voice
+  setMsgMode('bloomer');
+  voiceRecognition.onresult = async (e) => {
+    const text = e.results[0][0].transcript;
+    voiceActive=false;
+    if(btn){btn.textContent='🎤';btn.classList.remove('voice-active');}
+    addChatMsg({name:'Tú 🎤',c:'var(--ac)',ini:'🎤',bg:'rgba(200,240,100,.15)'},text,true);
+    const typing=addTypingIndicator();
+    const reply=await askBloomer(text);
+    typing.remove();
+    addBloomerMsg(reply);
+    // Text to speech reply
+    if('speechSynthesis' in window){
+      const cleanText = reply.replace(/<[^>]+>/g,'').replace(/🌸|🎵|⭐|💡|⚠️|📍|🗺️|☕|🚗/g,'');
+      const utt = new SpeechSynthesisUtterance(cleanText);
+      utt.lang='es-ES';utt.rate=0.95;utt.pitch=1;
+      window.speechSynthesis.speak(utt);
+    }
+  };
+  voiceRecognition.onerror = () => {
+    voiceActive=false;
+    if(btn){btn.textContent='🎤';btn.classList.remove('voice-active');}
+  };
+  voiceRecognition.onend = () => {
+    voiceActive=false;
+    if(btn){btn.textContent='🎤';btn.classList.remove('voice-active');}
+  };
+  voiceRecognition.start();
+}
+
+function scrollChat(){const e=document.getElementById('chMsgs');if(e)e.scrollTop=e.scrollHeight;}
+function updBadge(){const b=document.getElementById('chBadge');if(b){if(badgeN>0){b.style.display='inline-block';b.textContent=badgeN;}else b.style.display='none';}}
+
+// ═══════ WEATHER ═══════
+function switchWxZone(zone,btn){
+  wxZone=zone;wxDone=false;
+  document.querySelectorAll('#page-tiempo .tabs .tb').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  const lbl=document.getElementById('wxZoneLabel');
+  if(lbl)lbl.textContent=ZONES[zone].label;
+  loadWx(true);
+}
+
+async function loadWx(force=false){
+  if(wxDone&&!force)return;
+  const wc=document.getElementById('wCont'),wf=document.getElementById('wFest');
+  if(!wc)return;
+  wc.innerHTML='<div style="text-align:center;padding:28px;color:var(--txm)"><div class="wspin" style="margin:0 auto 9px;display:inline-block;width:20px;height:20px;border:2px solid var(--bd);border-top-color:var(--ac);border-radius:50%;animation:spin .8s linear infinite"></div><div style="font-size:12px">Conectando con Open-Meteo...</div></div>';
+  const z=ZONES[wxZone],fz=ZONES['maia'];
+  try{
+    const p1=new URLSearchParams({latitude:z.lat,longitude:z.lon,current:'temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,precipitation,apparent_temperature',hourly:'temperature_2m,precipitation_probability,precipitation,weather_code',daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset',timezone:'Europe/Lisbon',forecast_days:16});
+    const p2=new URLSearchParams({latitude:fz.lat,longitude:fz.lon,daily:'weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,precipitation_probability_max,sunrise,sunset',hourly:'precipitation_probability,precipitation,weather_code',timezone:'Europe/Lisbon',forecast_days:16});
+    const [r1,r2]=await Promise.all([fetch('https://api.open-meteo.com/v1/forecast?'+p1),fetch('https://api.open-meteo.com/v1/forecast?'+p2)]);
+    if(!r1.ok||!r2.ok)throw new Error('HTTP');
+    const [d1,d2]=await Promise.all([r1.json(),r2.json()]);
+    renderCurrent(d1,wc);
+    if(wf)renderFest(d2,wf);
+    wxDone=true;
+    const n=new Date(),wl=document.getElementById('wLast');
+    if(wl)wl.textContent='Actualizado: '+n.toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'})+' · Open-Meteo/ECMWF';
+    if(wxTimer)clearInterval(wxTimer);
+    wxTimer=setInterval(()=>{if(curPage==='tiempo'){wxDone=false;loadWx(true);}},30*60*1000);
+  }catch(e){
+    if(wc)wc.innerHTML='<div style="text-align:center;padding:28px;color:var(--ac2)"><div style="font-size:22px;margin-bottom:7px">⚠️</div><div style="font-size:12px">No se pudo cargar el tiempo.<br><small style="color:var(--txm)">Verifica tu conexión a internet.</small></div><button onclick="wxDone=false;loadWx(true)" style="margin-top:10px;padding:6px 14px;border-radius:999px;border:1px solid var(--bd2);background:transparent;color:var(--txm);cursor:pointer;font-size:10px">🔄 Reintentar</button></div>';
+  }
+}
+
+function renderCurrent(d,cont){
+  const c=d.current,dl=d.daily,h=d.hourly;
+  const wc=c.weather_code,T=Math.round(c.temperature_2m),TF=Math.round(c.apparent_temperature||T);
+  const hum=c.relative_humidity_2m,wind=Math.round(c.wind_speed_10m),prec=c.precipitation||0;
+  const rl=pLv(prec);
+  let curR='';
+  if(prec>0&&rl)curR=`<div style="margin-top:6px"><div style="font-size:9px;color:var(--txm);margin-bottom:2px">${rl.i} ${rl.l} · ${prec.toFixed(1)}mm/h</div><div style="height:3px;background:var(--s2);border-radius:999px"><div style="height:100%;width:80%;background:linear-gradient(90deg,var(--ac3),var(--ac));border-radius:999px"></div></div></div>`;
+  let daysH='';
+  for(let i=0;i<Math.min(7,dl.time.length);i++){
+    const dt=new Date(dl.time[i]+'T12:00');
+    const dn=dt.toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});
+    const dc=dl.weather_code[i],dmax=Math.round(dl.temperature_2m_max[i]),dmin=Math.round(dl.temperature_2m_min[i]);
+    const dps=dl.precipitation_sum[i]||0,dpp=dl.precipitation_probability_max[i]||0;
+    const drL=pLv(dps);
+    const isFest=dl.time[i]==='2026-06-27'||dl.time[i]==='2026-06-28';
+    const pfx=dl.time[i];
+    const rh=[];
+    for(let j=0;j<h.time.length;j++){if(h.time[j].startsWith(pfx)&&(h.precipitation[j]||0)>0.1)rh.push({hr:h.time[j].split('T')[1],pp:Math.round(h.precipitation_probability[j]||0)});}
+    let rainH='<div style="font-size:9px;color:var(--ac);margin-top:4px">☀️ Sin lluvia</div>';
+    if(dps>0&&drL){const f=rh.length?rh[0].hr:'—',la=rh.length?rh[rh.length-1].hr:'—';rainH=`<div style="margin-top:5px"><div style="font-size:9px;color:var(--txm);margin-bottom:2px">💧 ${dpp}% · ${dps.toFixed(1)}mm</div><div style="height:3px;background:var(--s2);border-radius:999px"><div style="height:100%;width:${Math.min(dpp,100)}%;background:var(--ac3);border-radius:999px"></div></div></div>${rh.length?`<div style="font-size:9px;color:var(--ac3);margin-top:3px">${drL.i} ${f}→${la}</div>`:''}`;}
+    daysH+=`<div style="background:var(--s1);border:1px solid ${isFest?'rgba(200,240,100,.3)':dps>0?'rgba(100,200,240,.3)':'var(--bd)'};border-radius:13px;padding:14px;text-align:center;${isFest?'background:rgba(200,240,100,.05)':dps>0?'background:rgba(100,200,240,.04)':''}"><div style="font-family:var(--fh);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:${isFest?'var(--ac)':'var(--txm)'};margin-bottom:7px">${isFest?'🌸 ':''} ${dn}</div><span style="font-size:28px;display:block;margin-bottom:5px">${wxE(dc)}</span><div style="font-family:var(--fh);font-size:21px;font-weight:800">${dmax}°<span style="font-size:12px;color:var(--txm);font-weight:400">/${dmin}°</span></div><div style="font-size:9px;color:var(--txm);margin-top:2px">${wxD(dc)}</div>${rainH}${isFest?'<div style="display:inline-block;margin-top:6px;font-size:9px;font-weight:700;padding:2px 7px;border-radius:999px;background:rgba(200,240,100,.15);color:var(--ac)">FESTIVAL</div>':''}</div>`;
+  }
+  cont.innerHTML=`<div style="background:linear-gradient(135deg,rgba(200,240,100,.06),rgba(100,200,240,.04));border:1px solid rgba(200,240,100,.25);border-radius:13px;padding:18px;text-align:center;margin-bottom:12px"><div style="font-family:var(--fh);font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);margin-bottom:7px">${ZONES[wxZone].label} · AHORA</div><span style="font-size:38px;display:block;margin-bottom:5px">${wxE(wc)}</span><div style="font-family:var(--fh);font-size:30px;font-weight:800">${T}°C</div><div style="font-size:11px;color:var(--txm);margin-top:2px">${wxD(wc)} · Sensación ${TF}°C</div><div style="display:flex;justify-content:center;gap:12px;margin-top:7px"><span style="font-size:10px;color:var(--txm)">💧 ${hum}%</span><span style="font-size:10px;color:var(--txm)">💨 ${wind} km/h</span></div>${curR}</div><div style="font-size:10px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--ac);margin-bottom:7px">📅 Próximos 7 días</div><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:9px;margin-bottom:16px">${daysH}</div>`;
+}
+
+function renderFest(d,cont){
+  if(!cont)return;
+  const dl=d.daily,h=d.hourly;
+  const fds=['2026-06-27','2026-06-28'];
+  let html='';
+  for(const fd of fds){
+    const idx=dl.time.indexOf(fd);const isS=fd==='2026-06-27';
+    if(idx<0){html+=`<div style="background:rgba(200,240,100,.05);border:1px solid rgba(200,240,100,.3);border-radius:13px;padding:16px;text-align:center"><div style="font-family:var(--fh);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:7px">${isS?'Sáb 27 Jun':'Dom 28 Jun'} 🌸</div><span style="font-size:28px;display:block;margin-bottom:5px">📅</span><div style="font-size:11px;color:var(--txm);text-align:center">Previsión disponible ~14 días antes<br><a href="https://www.meteoblue.com/es/tiempo/semana/maia_portugal" target="_blank" style="color:var(--ac3)">meteoblue.com</a></div></div>`;continue;}
+    const dc=dl.weather_code[idx],dmax=Math.round(dl.temperature_2m_max[idx]),dmin=Math.round(dl.temperature_2m_min[idx]);
+    const dps=dl.precipitation_sum[idx]||0,dpp=dl.precipitation_probability_max[idx]||0;
+    const sr=(dl.sunrise?.[idx]||'').split('T')[1]?.slice(0,5)||'';
+    const ss=(dl.sunset?.[idx]||'').split('T')[1]?.slice(0,5)||'';
+    const drL=pLv(dps);
+    const rh=[];
+    for(let j=0;j<h.time.length;j++){if(h.time[j].startsWith(fd)&&(h.precipitation[j]||0)>0.1)rh.push({hr:h.time[j].split('T')[1],pp:Math.round(h.precipitation_probability[j]||0)});}
+    let rd='<div style="font-size:10px;color:var(--ac);margin-top:7px">☀️ Sin lluvia prevista — ¡Perfecto para el festival!</div>';
+    if(dps>0&&drL){const f=rh.length?rh[0].hr:'—',la=rh.length?rh[rh.length-1].hr:'—';rd=`<div style="background:var(--s2);border-radius:7px;padding:8px;margin-top:8px;font-size:10px"><div style="color:var(--ac3);font-weight:700;font-size:9px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px">${drL.i} ${drL.l} · ${dps.toFixed(1)}mm · ${dpp}%</div><div style="color:var(--txm);font-size:9px;margin-bottom:4px">⏰ Hora: ${f} → ${la}</div>${rh.slice(0,4).map(r=>`<div style="display:flex;align-items:center;gap:4px;margin-bottom:3px"><div style="color:var(--txm);width:30px;font-size:9px">${r.hr}</div><div style="flex:1;height:3px;background:var(--s3);border-radius:999px"><div style="height:100%;width:${Math.min(r.pp,100)}%;background:var(--ac3);border-radius:999px"></div></div><div style="color:var(--ac3);font-size:9px;width:24px;text-align:right">${r.pp}%</div></div>`).join('')}<div style="color:var(--ac4);font-size:9px;margin-top:3px">💡 Chubasquero ligero recomendado</div></div>`;}
+    html+=`<div style="background:rgba(200,240,100,.05);border:1px solid rgba(200,240,100,.3);border-radius:13px;padding:16px"><div style="font-family:var(--fh);font-size:9px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin-bottom:8px">${isS?'Sábado 27 Junio':'Domingo 28 Junio'} 🌸 FESTIVAL</div><div style="display:flex;align-items:center;gap:10px;margin-bottom:8px"><span style="font-size:30px">${wxE(dc)}</span><div><div style="font-family:var(--fh);font-size:22px;font-weight:800">${dmax}°<span style="font-size:12px;color:var(--txm);font-weight:400">/${dmin}°</span></div><div style="font-size:10px;color:var(--txm)">${wxD(dc)}</div></div></div>${sr?`<div style="font-size:10px;color:var(--txm);margin-bottom:5px">🌅 ${sr} · 🌇 ${ss}</div>`:''}<div style="margin-bottom:4px"><div style="font-size:9px;color:var(--txm);margin-bottom:2px">💧 Prob. lluvia: ${dpp}%</div><div style="height:3px;background:var(--s2);border-radius:999px"><div style="height:100%;width:${Math.min(dpp,100)}%;background:linear-gradient(90deg,var(--ac3),var(--ac));border-radius:999px"></div></div></div>${rd}<div style="display:inline-block;margin-top:7px;font-size:9px;font-weight:700;padding:2px 7px;border-radius:999px;background:rgba(200,240,100,.15);color:var(--ac)">🌸 BLOOM</div></div>`;
+  }
+  cont.innerHTML=`<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px">${html}</div>`;
+}
+
+// ═══════ EXPENSES ═══════
+function addExpense(){
+  const desc=document.getElementById('exD').value.trim();
+  const amt=parseFloat(document.getElementById('exA').value);
+  const cat=document.getElementById('exC').value;
+  const payer=document.getElementById('exP').value;
+  const split=document.getElementById('exS').value;
+  if(!desc||isNaN(amt)||amt<=0){showToast('⚠️ Añade descripción e importe válido');return;}
+  const pt=travelers.find(t=>t.id===payer)||{name:payer,c:'var(--txm)',id:payer,bg:'var(--s2)',ini:'?'};
+  expenses.push({id:Date.now(),desc,amt,cat,payer,pt:{name:pt.name,id:pt.id},split,date:new Date().toLocaleDateString('es-ES')});
+  document.getElementById('exD').value='';document.getElementById('exA').value='';
+  saveState();closeModal('moEx');renderExpenses();showToast('💸 Gasto guardado');
+}
+function delExpense(id){
+  expenses=expenses.filter(e=>e.id!==id);
+  saveState();renderExpenses();showToast('🗑 Gasto eliminado');
+}
+function updateExpenseSummary(){
+  const tot=expenses.reduce((s,e)=>s+(Number(e.amt)||0),0);
+  const sT=document.getElementById('sTotal');if(sT)sT.textContent=tot.toFixed(2)+' €';
+  const byT={};travelers.forEach(t=>byT[t.id]=0);
+  expenses.forEach(e=>{if(byT[e.payer]!==undefined)byT[e.payer]+=(Number(e.amt)||0);});
+  const s0=document.getElementById('sT0');if(s0&&travelers[0])s0.textContent=(byT[travelers[0].id]||0).toFixed(2)+' €';
+  const s1=document.getElementById('sT1');if(s1&&travelers[1])s1.textContent=(byT[travelers[1].id]||0).toFixed(2)+' €';
+  const be=document.getElementById('sBal');
+  if(be){
+    if(travelers.length>=2){
+      const diff=(byT[travelers[0].id]||0)-(byT[travelers[1].id]||0);
+      if(Math.abs(diff)<0.01){be.textContent='✅ OK';be.style.color='var(--ac)';}
+      else if(diff>0){be.textContent=travelers[1].name+' debe '+Math.abs(diff/2).toFixed(2)+'€';be.style.color='var(--ac4)';}
+      else{be.textContent=travelers[0].name+' debe '+Math.abs(diff/2).toFixed(2)+'€';be.style.color='var(--ac4)';}
+    }else{be.textContent='—';be.style.color='var(--ac3)';}
+  }
+}
+function renderExpenses(){
+  const list=document.getElementById('exList');if(!list)return;
+  updateExpenseSummary();
+  if(expenses.length===0){
+    list.innerHTML='<div style="text-align:center;padding:30px;color:var(--txm)"><div style="font-size:30px;margin-bottom:8px">🧾</div><div style="font-size:12px">Sin gastos aún. Pulsa ➕ para añadir.</div></div>';
+    return;
+  }
+  list.innerHTML=expenses.map(e=>{
+    const pt=travelers.find(t=>t.id===e.payer);
+    const pc=pt?pt.c:'var(--txm)';
+    const pn=pt?pt.name:e.payer;
+    return `<div class="ex-item"><div class="ex-ci">${escapeHTML(e.cat)}</div><div class="ex-inf"><div class="ex-desc">${escapeHTML(e.desc)}</div><div class="ex-meta"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:${pc};margin-right:3px"></span>${escapeHTML(pn)} · ${escapeHTML(e.date)} · <span style="font-size:9px;padding:1px 6px;border-radius:999px;border:1px solid var(--bd);color:var(--txd)">${escapeHTML(e.split)}</span></div></div><div class="ex-amt">${(Number(e.amt)||0).toFixed(2)} €</div><button class="ex-del" onclick="delExpense(${Number(e.id)})" title="Eliminar">🗑</button></div>`;
+  }).join('');
+}
+function exportExpensesCSV(){
+  const rows=[['Fecha','Descripcion','Categoria','Pagado por','Division','Importe EUR']];
+  expenses.forEach(e=>{
+    const pt=travelers.find(t=>t.id===e.payer);
+    rows.push([e.date||'',e.desc||'',e.cat||'',pt?pt.name:e.payer||'',e.split||'',(Number(e.amt)||0).toFixed(2)]);
+  });
+  const csv=rows.map(r=>r.map(v=>`"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');
+  const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='bloom-gastos.csv';document.body.appendChild(a);a.click();
+  setTimeout(()=>{document.body.removeChild(a);URL.revokeObjectURL(url);},1000);
+  showToast('⬇️ CSV descargado');
+}
+function shareExpensesWhatsApp(){
+  const total=expenses.reduce((s,e)=>s+(Number(e.amt)||0),0);
+  const lines=['🌸 Bloom Trip — Gastos','Total: '+total.toFixed(2)+' €',''];
+  expenses.slice(-12).forEach(e=>{
+    const pt=travelers.find(t=>t.id===e.payer);
+    lines.push(`${e.cat||'💸'} ${e.desc}: ${(Number(e.amt)||0).toFixed(2)}€ · ${pt?pt.name:e.payer}`);
+  });
+  if(!expenses.length)lines.push('Aún no hay gastos registrados.');
+  window.open('https://wa.me/?text='+encodeURIComponent(lines.join('\n')),'_blank');
+}
+function backupData(){
+  const blob=new Blob([JSON.stringify({travelers,expenses,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');a.href=url;a.download='bloom-trip-backup.json';document.body.appendChild(a);a.click();
+  setTimeout(()=>{document.body.removeChild(a);URL.revokeObjectURL(url);},1000);
+}
+function resetAppData(){
+  if(confirm('¿Borrar gastos, viajeros y sesión local de esta app?')){
+    localStorage.removeItem(BLOOM_STORAGE);
+    localStorage.removeItem('bloom_pin_ok');
+    location.reload();
+  }
+}
+
+// ═══════ TABS ═══════
+function showDay(id,btn){
+  ['v','s','d','l'].forEach(x=>{const e=document.getElementById('day'+x);if(e)e.style.display='none';});
+  document.querySelectorAll('#page-plan .tabs .tb').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  const t=document.getElementById('day'+id);if(t)t.style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ═══════ MODALS ═══════
+function openModal(id){const el=document.getElementById(id);if(el)el.classList.add('open');}
+function closeModal(id){const el=document.getElementById(id);if(el)el.classList.remove('open');}
+document.querySelectorAll('.mo').forEach(m=>{m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('open');});});
+function showOS(os,btn){
+  ['Ios','Android','Share'].forEach(x=>{const e=document.getElementById('os'+x);if(e)e.style.display='none';});
+  const t=document.getElementById('os'+os[0].toUpperCase()+os.slice(1));if(t)t.style.display='block';
+  document.querySelectorAll('.os-tabs .os-btn').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');
+}
+
+// ═══════ SPOTIFY PLAYER ═══════
+function spToggle(){
+  spPlaying=!spPlaying;
+  const btn=document.getElementById('spPlayBtn');
+  const wrap=document.getElementById('spIframeWrap');
+  const sub=document.getElementById('spSub');
+  if(btn)btn.textContent=spPlaying?'⏸':'▶';
+  if(wrap)wrap.style.display=spPlaying?'block':'none';
+  if(sub)sub.textContent=spPlaying?'Reproductor oficial abierto · inicia sesión para canciones completas':'Pulsa ▶ para mostrar el reproductor oficial';
+  if(spPlaying){
+    if(spInterval)clearInterval(spInterval);
+    spInterval=setInterval(()=>{spPct=(spPct+0.35)%100;const f=document.getElementById('spProgFill');if(f)f.style.width=spPct+'%';},450);
+  } else {
+    if(spInterval){clearInterval(spInterval);spInterval=null;}
+  }
+}
+function spHide(){
+  const p=document.getElementById('spPlayer'),w=document.getElementById('spIframeWrap'),m=document.getElementById('spMiniBtn');
+  if(p)p.style.display='none';
+  if(w)w.style.display='none';
+  if(m)m.style.display='flex';
+  spPlaying=false;
+  const btn=document.getElementById('spPlayBtn');if(btn)btn.textContent='▶';
+}
+function spShow(){
+  const p=document.getElementById('spPlayer'),m=document.getElementById('spMiniBtn');
+  if(p)p.style.display='flex';
+  if(m)m.style.display='none';
+}
+
+// ═══════ DOWNLOAD (iOS compatible) ═══════
+function downloadApp(){
+  const html='<!DOCTYPE html>'+document.documentElement.outerHTML;
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+  if(isIOS){
+    // Safari iOS no muestra diálogo de guardado con Blob+download.
+    // Abrimos el HTML como data URI en una nueva pestaña: esa pestaña
+    // ES la app, y desde ahí Safari permite "Añadir a pantalla de inicio".
+    try{
+      const dataUrl = 'data:text/html;charset=utf-8,' + encodeURIComponent(html);
+      const w = window.open(dataUrl, '_blank');
+      if(!w){
+        alert('📱 Activa las ventanas emergentes: Ajustes → Safari → Bloqueo de ventanas → Desactivar. Luego vuelve a pulsar el botón.');
+        return;
+      }
+      setTimeout(()=>{
+        alert('🌸 ¡Listo! Esta nueva pestaña ES la app.\\n\\nPara instalarla en tu pantalla de inicio:\\n1. Toca el botón Compartir ⬆ (abajo en Safari)\\n2. Elige "Añadir a pantalla de inicio"\\n3. Ponle el nombre "Bloom Trip" y pulsa Añadir\\n\\n¡Ya tendrás el icono 🌸 en tu pantalla!');
+      }, 600);
+    }catch(e){
+      alert('No se pudo abrir. Activa ventanas emergentes en Ajustes → Safari y vuelve a intentarlo.');
+    }
+    return;
+  }
+
+  // Android / Escritorio: Blob download funciona perfectamente
+  try{
+    const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');a.href=url;a.download='index.html';a.style.display='none';
+    document.body.appendChild(a);a.click();
+    setTimeout(()=>{document.body.removeChild(a);URL.revokeObjectURL(url);},3000);
+  }catch(e){
+    const w=window.open('','_blank');
+    if(w){w.document.write(html);w.document.close();}
+    else alert('Activa ventanas emergentes para descargar la app.');
+  }
+}
+
+// ═══════ COPY ═══════
+function copyTxt(t,btn){
+  const orig=btn.textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(()=>{btn.textContent='✅';setTimeout(()=>btn.textContent=orig,2000);}).catch(()=>{btn.textContent='✅';setTimeout(()=>btn.textContent=orig,2000);});}
+  else{try{const el=document.createElement('textarea');el.value=t;document.body.appendChild(el);el.select();document.execCommand('copy');document.body.removeChild(el);}catch(e){}btn.textContent='✅';setTimeout(()=>btn.textContent=orig,2000);}
+}
+
+// ═══════ PWA MANIFEST ═══════
+function injectManifest(){
+  const mEl=document.getElementById('pwaManifest');
+  if(mEl)mEl.setAttribute('href','manifest.json');
+  let atIcon=document.querySelector('link[rel="apple-touch-icon"]');
+  if(!atIcon){atIcon=document.createElement('link');atIcon.rel='apple-touch-icon';document.head.appendChild(atIcon);}
+  atIcon.href='icon.svg';
+}
+
+// ═══════ INIT ═══════
+injectManifest();
+loadSavedState();
+initProductionFeatures();
+renderTravelers();
+renderExpenses();
+SP('home');
+setMsgMode('group');
+
+// Proactive Bloomer check on load
+setTimeout(()=>{
+  addBloomerMsg('🔔 <strong>Aviso automático:</strong> Los horarios oficiales del festival aún no han sido publicados. En cuanto aparezcan en <a href="https://www.instagram.com/bloomfest.pt" target="_blank" style="color:var(--ac3)">@bloomfest.pt</a> o en Shotgun, os avisaré aquí. ¡Seguid atentos! 🌸');
+},2000);
+</script>
+<style>@keyframes spin{to{transform:rotate(360deg)}}</style>
+</body>
+</html>
